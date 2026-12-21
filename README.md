@@ -131,7 +131,6 @@ We use four public manuals for the UR5e robot and its gripper. **The PDFs are no
 │   ├── results/      # final evaluation results (22 Dec 2026)
 │   ├── requirements.txt
 │   └── README.md     # how to run the code
-├── feasibility_bm25.py      # first BM25 feasibility check (P3)
 ├── FactoryDocs_*.pptx / .pdf  # milestone presentations and proposal
 ├── Input Documents/
 ├── References_Documents/
