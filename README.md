@@ -131,7 +131,7 @@ We use four public manuals for the UR5e robot and its gripper. **The PDFs are no
 │   ├── results/      # final evaluation results (22 Dec 2026)
 │   ├── requirements.txt
 │   └── README.md     # how to run the code
-├── FactoryDocs_*.pptx / .pdf  # milestone presentations and proposal
+├── docs/                  # milestone presentations and reports (01_Oct20 … 05_Dec22)
 ├── Input Documents/
 ├── References_Documents/
 └── README.md
