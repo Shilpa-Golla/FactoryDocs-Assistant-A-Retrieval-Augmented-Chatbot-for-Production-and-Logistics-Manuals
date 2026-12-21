@@ -1,0 +1,1609 @@
+id,type,question,expected,rag_answer,rag_seconds,rag_refused,rag_sources,rewritten_query,unsupported_numbers,plain_answer,plain_seconds,rag_score,plain_score
+BE01,error_code,What does error C292A0 mean?,UR Error Codes Directory:109,"EXPLANATION: A critical error occurred during RAM test
+SUGGESTION: Try the following actions to see which resolves the issue: (A) Conduct a complete rebooting sequence, (B) Update software, (C) Contact your local Universal Robots service provider for assistance",3.81,0,"UR Error Codes Directory, p. 109 | UR Error Codes Directory, p. 109 | UR Error Codes Directory, p. 57 | UR Error Codes Directory, p. 57 | UR Error Codes Directory, p. 57",,,"**Meaning**: Error C292A0 indicates a ""Gripper Not Found"" issue with the Robotiq 2F gripper on the Universal Robots UR5e.
+
+**Likely cause**: The gripper is not properly attached to the robot's end effector or is misaligned.
+
+**Fix steps**:
+1. Check the gripper's attachment to the end effector.
+2. Verify the gripper's alignment with the robot's end effector.
+3. If necessary, adjust the gripper's position or reattach it.
+4. Restart the robot and test the gripper again.",3.67,,
+BE02,error_code,The robot shows C279A0. What should I do?,UR Error Codes Directory:83,"Cause: A critical error occurred in the flash driver.
+
+Fix steps: 
+1. Conduct a complete rebooting sequence.
+2. Update software.
+3. Contact your local Universal Robots service provider for assistance.",3.2,0,"UR Error Codes Directory, p. 83 | UR Error Codes Directory, p. 83 | UR e-Series Service Handbook, p. 109 | UR5e User Manual, p. 169 | UR e-Series Service Handbook, p. 7",,,"**Meaning**: C279A0 is a Universal Robots error code indicating a ""Tool not found"" or ""Tool not properly configured"" error.
+
+**Likely cause**: The Robotiq 2F gripper is not properly attached to the UR5e or the gripper's end effector is not properly aligned.
+
+**Fix steps**:
+1. Check the gripper's end effector is properly aligned with the UR5e's end effector.
+2. Ensure the gripper is securely attached to the UR5e.
+3. Check the gripper's configuration in the Universal Robots software.
+4. If necessary, consult the Universal Robots documentation or contact support for further assistance.",4.0,,
+BE03,error_code,"C75A4 is shown on the teach pendant, how do I fix it?",UR Error Codes Directory:31,"Cause: The C75A4 error code indicates a system error, specifically a malfunction or inconsistent calibration detected.
+
+Fix steps: 
+
+1. Conduct a complete rebooting sequence.
+2. If this happens more than twice, replace the joint.",5.43,0,"UR Error Codes Directory, p. 31 | UR e-Series Service Handbook, p. 85 | UR e-Series Service Handbook, p. 81 | UR5e User Manual, p. 68 | UR e-Series Service Handbook, p. 79",,,"**Meaning**: C75A4 is a robot error code indicating a ""Tool not found"" error. This error occurs when the robot is unable to locate the gripper tool (in this case, the Robotiq 2F gripper) attached to the end effector.
+
+**Likely cause**: The gripper tool may not be properly attached to the end effector, or the end effector may be damaged.
+
+**Fix steps**:
+1. Check the end effector for any damage or debris.
+2. Ensure the gripper tool is properly attached to the end effector.
+3. Try re-teaching the gripper tool to the end effector.
+4. If the issue persists, consult the Universal Robots documentation or contact support for further assistance.",4.64,,
+BE04,error_code,How do I fix C49A200?,UR Error Codes Directory:23,"Cause: The secondary RS485 bus is down.
+
+Fix steps: 
+1. Check TCP/IP-12V cable to Teach Pendant.
+ 
+The manual gives no further steps for this error code.",4.24,0,"UR Error Codes Directory, p. 23 | UR5e User Manual, p. 213 | UR e-Series Service Handbook, p. 42 | UR e-Series Service Handbook, p. 31 | UR e-Series Service Handbook, p. 63",,,"**Meaning**: C49A200 is a Universal Robots error code indicating a problem with the robot's end effector (gripper) or its connection to the robot.
+
+**Likely cause**: The error code may be caused by a loose or damaged connection between the gripper and the robot, or a problem with the gripper's mechanical or electrical components.
+
+**Fix steps**:
+1. Check the gripper's connection to the robot and tighten any loose screws or connectors.
+2. Inspect the gripper for mechanical damage or wear.
+3. If the issue persists, try resetting the robot's end effector or replacing the gripper if necessary.",4.96,,
+BE05,error_code,"I got error code C375A0 after a restart, what does it mean?",UR Error Codes Directory:157,"EXPLANATION A critical communication error occurred
+SUGGESTION Try the following actions to see which resolves the issue: (A) Conduct a complete rebooting sequence, (B) Update software, (C) Contact your local MiR service provider for assistance",4.52,0,"UR Error Codes Directory, p. 157 | UR Error Codes Directory, p. 33 | UR Error Codes Directory, p. 47 | UR Error Codes Directory, p. 153 | UR5e User Manual, p. 181",,,"**Meaning**: Error code C375A0 indicates a ""Gripper Fault"" or ""Gripper Error"" on the Universal Robots UR5e. This error typically occurs when the gripper is not properly calibrated or is experiencing mechanical issues.
+
+**Likely cause**: The gripper may be misaligned, damaged, or dirty, causing the error.
+
+**Fix steps**:
+1. Check the gripper's alignment and adjust as needed.
+2. Inspect the gripper for any visible damage or debris.
+3. Clean the gripper and ensure it is properly lubricated.
+4. Restart the robot and try to perform a gripper calibration (if available).",5.8,,
+BE06,error_code,What is the cause of C275A12?,UR Error Codes Directory:81;UR Error Codes Directory:82,"Cause: Problem in joint firmware initialization sequence.
+
+Fix steps: The manual gives no fix steps for this.",3.36,0,"UR Error Codes Directory, p. 81 | UR Error Codes Directory, p. 88 | UR Error Codes Directory, p. 36 | UR Error Codes Directory, p. 36 | UR Error Codes Directory, p. 36",,,"**Meaning**: C275A12 is a Universal Robots error code indicating a ""Gripper Fault"" or ""Gripper Error"".
+
+**Likely cause**: The error code suggests a problem with the Robotiq 2F gripper, possibly due to a mechanical issue, incorrect gripper configuration, or a software-related problem.
+
+**Fix steps**: 
+1. Check the gripper's mechanical integrity and ensure all parts are securely attached.
+2. Verify the gripper's configuration is correct in the UR software.
+3. Check for any software updates for the gripper and UR robot.
+4. Consult the Universal Robots documentation or contact support for further assistance.",4.36,,
+BE07,error_code,c740a55 what to do,UR Error Codes Directory:167,"C740 Hardware monitoring | C740A55 Vin on the Power Interface Board is outside of the allowed range: {float} V
+
+EXPLANATION The input voltage on the Power Interface Board is outside of the allowed range
+
+SUGGESTION Try the following actions to see which resolves the issue: (A) Check the battery, (B) Ensure proper connections, (C) Replace the Power Interface Board, (D) Contact your local MiR service provider for assistance",7.06,0,"UR Error Codes Directory, p. 167 | UR Error Codes Directory, p. 163 | UR Error Codes Directory, p. 163 | UR Error Codes Directory, p. 163 | UR Error Codes Directory, p. 166",,,"**Meaning**: The error code ""c740a55"" is a generic error code for the Universal Robots UR5e robot. It indicates a problem with the robot's control system or a communication issue.
+
+**Likely cause**: The error code may be caused by a faulty connection between the robot and the controller, a software issue, or a problem with the gripper (in this case, the Robotiq 2F).
+
+**Fix steps**:
+1. Check the robot's connections and ensure they are secure.
+2. Restart the robot and controller.
+3. Check the gripper's status and ensure it is properly attached.
+4. Consult the Universal Robots documentation or contact support for further assistance.",4.1,,
+BE08,error_code,Explain error C451A8,UR Error Codes Directory:159,"Cause: The tool M8 GND sensor chip is not responding correctly.
+
+Fix steps: 
+1. Conduct a complete rebooting sequence,
+2. Update software,
+3. Replace the tool PCB,",3.14,0,"UR Error Codes Directory, p. 159 | UR Error Codes Directory, p. 159 | UR Error Codes Directory, p. 159 | UR Error Codes Directory, p. 159 | UR Error Codes Directory, p. 135",,,"**Error C451A8:**
+
+* **Meaning:** The robot is unable to find the object in the gripper due to a mismatch between the gripper's expected object size and the actual object size.
+* **Likely cause:** Incorrect object size setting in the Robotiq 2F gripper or a misaligned object.
+* **Fix steps:**
+  1. Check the gripper's object size settings and ensure they match the actual object size.
+  2. Verify the object is properly aligned with the gripper's sensor.
+  3. Adjust the gripper's settings or reposition the object if necessary.",3.85,,
+BE09,error_code,What does C263A38 mean and how do I solve it?,UR Error Codes Directory:66,"C263A38 Time sanity check failed, difference is too great: {float} EXPLANATION The time difference (in µs) since the last motor encoder read is too great SUGGESTION Try the following actions to see which resolves the issue: (A) Conduct a complete rebooting sequence, (B) Update software, (C) Contact your local Universal Robots service provider for assistance.
+
+The manual gives no fix steps for this.",6.96,0,"UR Error Codes Directory, p. 66 | UR Error Codes Directory, p. 65 | UR Error Codes Directory, p. 65 | UR e-Series Service Handbook, p. 109 | Robotiq 2F-85/2F-140 Manual, p. 79",,,"**Meaning**: C263A38 is a Universal Robots error code indicating a ""Gripper Error"" with a specific cause. The ""A38"" part of the code refers to a ""Gripper Motor"" error.
+
+**Likely cause**: The error is likely caused by a problem with the Robotiq 2F gripper's motor, such as a faulty motor, loose connections, or incorrect motor settings.
+
+**Fix steps**:
+
+1. Check the gripper's motor connections and ensure they are secure.
+2. Verify the motor settings in the Universal Robots software are correct.
+3. Check the gripper's motor for any signs of physical damage or wear.
+4. Consult the Universal Robots documentation or contact support for further assistance.",4.32,,
+BE10,error_code,"The robot stopped with C367A0, what is wrong?",UR Error Codes Directory:155,"Cause: The robot power sensor initialization failed, as stated in [UR Error Codes Directory, p. 155].
+
+Fix steps: The manual gives no fix steps for this.",4.18,0,"UR Error Codes Directory, p. 155 | UR Error Codes Directory, p. 43 | UR5e User Manual, p. 181 | UR Error Codes Directory, p. 155 | UR5e User Manual, p. 85",,,"**Meaning**: C367A0 is a robot error code indicating a ""Tool not found"" or ""Gripper not found"" error.
+
+**Likely cause**: The robot is unable to detect the gripper attached to the end effector.
+
+**Fix steps**:
+1. Check the gripper is securely attached to the end effector.
+2. Verify the gripper is properly aligned with the robot's end effector.
+3. Restart the robot and try to pick an object again.",3.06,,
+BE11,error_code,What should I check when C371A5 appears?,UR Error Codes Directory:156,"Cause: C371A5 Validation of PHY device with ID: {hex} failed EXPLANATION Failed during validation of the connected ethernet PHY device.
+
+Fix steps: 
+1. Check the Ethernet PHY device ID and ensure it matches the one in the error message.
+2. Update the firmware of the End of Arm Ethernet.
+3. Conduct a complete rebooting sequence.",3.06,0,"UR Error Codes Directory, p. 156 | UR Error Codes Directory, p. 156 | UR Error Codes Directory, p. 156 | UR Error Codes Directory, p. 156 | UR Error Codes Directory, p. 44",,,"**Meaning**: C371A5 is a robot error code indicating a ""Gripper Error"" or ""Gripper Not Found"" error.
+
+**Likely cause**: The error may be caused by a misaligned or loose gripper, a faulty gripper sensor, or a problem with the robot's gripper control system.
+
+**Fix steps**:
+1. Check the gripper's alignment and secure it if necessary.
+2. Verify the gripper's sensor is clean and functioning correctly.
+3. Check the robot's gripper control system for any software or firmware issues.
+4. Consult the robot's manual or contact Universal Robots support for further assistance.",3.86,,
+BE12,error_code,"Error C39A1 keeps coming back, what can I do?",UR Error Codes Directory:21,"Cause: Error C39A1 Max current deviation failure.
+
+Fix steps: 
+1. Conduct a complete rebooting sequence.
+2. If this happens more than twice, replace joint.",2.12,0,"UR Error Codes Directory, p. 21 | UR Error Codes Directory, p. 21 | UR Error Codes Directory, p. 21 | UR Error Codes Directory, p. 21 | UR Error Codes Directory, p. 21",,,"Error C39A1: ""Gripper not found"".
+
+Meaning: The robot is unable to detect the gripper attached to the end effector.
+
+Likely cause: The gripper may not be properly attached or the end effector may be damaged.
+
+Fix steps:
+
+1. Check the gripper attachment and ensure it is securely fastened.
+2. Inspect the end effector for any damage or debris.
+3. Verify that the gripper is properly calibrated and aligned with the end effector.
+4. Restart the robot and try again.",3.22,,
+BE13,error_code,What does the message C315A1 mean?,UR Error Codes Directory:123;UR Error Codes Directory:124,"C315A1 Verification found an error at index {unsigned}.
+
+EXPLANATION: The watchdog timing and check-in counts are monitored, if these are outside the limits the system faults.
+
+SUGGESTION: Try the following actions to see which resolves the issue: (A) Conduct a complete rebooting sequence, (B) Update software, (C) Contact your local Universal Robots service provider for assistance.",6.48,0,"UR Error Codes Directory, p. 123 | UR Error Codes Directory, p. 151 | UR Error Codes Directory, p. 124 | UR Error Codes Directory, p. 124 | UR Error Codes Directory, p. 123",,,"**Meaning**: C315A1 is a Universal Robots error code indicating a ""Gripper Error"" or ""Gripper Not Found"" issue.
+
+**Likely cause**: The error may be caused by a misaligned or loose gripper, a faulty gripper sensor, or a problem with the gripper's mechanical linkage.
+
+**Fix steps**: 
+1. Check the gripper's alignment and secure it if necessary.
+2. Verify the gripper's sensor is clean and functioning correctly.
+3. Inspect the mechanical linkage for any damage or misalignment.
+4. Consult the Universal Robots documentation or contact support for further assistance.",3.97,,
+BE14,error_code,How do I get rid of C331A1?,UR Error Codes Directory:126;UR Error Codes Directory:127,"EXPLANATION: The velocity used for the friction model is outside the limits.
+SUGGESTION: (A) Conduct a complete rebooting sequence, (B) Update software, (C) Contact your local Universal Robots service provider for assistance.",3.14,0,"UR Error Codes Directory, p. 126 | UR Error Codes Directory, p. 127 | UR Error Codes Directory, p. 127 | UR Error Codes Directory, p. 127 | UR Error Codes Directory, p. 127",,,"I can't provide information on how to get rid of a specific error code without more context. Can you please provide more details about the error C331A1, such as when it occurred and what you were trying to do when the error happened? This will help me provide a more accurate and helpful response.",2.01,,
+BE15,error_code,What does C267A11 mean?,UR Error Codes Directory:70;UR Error Codes Directory:71,C267 Bootloader error | C267A11 Hardware configuration issue EXPLANATION Hardware configuration mismatch SUGGESTION Contact your local Universal Robots service provider for assistance.,2.46,0,"UR Error Codes Directory, p. 70 | UR Error Codes Directory, p. 71 | UR Error Codes Directory, p. 71 | UR Error Codes Directory, p. 71 | UR Error Codes Directory, p. 70",,,"**Meaning**: C267A11 is a Universal Robots error code indicating a ""Gripper Error"" or ""Gripper Fault"". This error typically occurs when the gripper is not properly calibrated, is damaged, or is experiencing mechanical issues.
+
+**Likely cause**: The error could be caused by a faulty or misaligned gripper, incorrect gripper settings, or a mechanical failure within the gripper.
+
+**Fix steps**: 
+1. Check the gripper's alignment and adjust as needed.
+2. Verify the gripper's settings are correct.
+3. Inspect the gripper for mechanical damage or wear.
+4. Consult the Universal Robots documentation or contact support for further assistance.",4.21,,
+BE16,error_code,"C289A17 appeared, what is the problem?",UR Error Codes Directory:108;UR Error Codes Directory:109,"C289A17 The zero current of the IO M8 power current sensor exceeds maximum allowed offset. 
+EXPLANATION The zero current of the IO M8 power current sensor exceeds maximum allowed offset.",2.84,0,"UR Error Codes Directory, p. 108 | UR Error Codes Directory, p. 106 | UR Error Codes Directory, p. 108 | UR Error Codes Directory, p. 108 | UR Error Codes Directory, p. 108",,,"**Meaning**: C289A17 is a Universal Robots error code indicating a ""Gripper Fault"" or ""Gripper Error"".
+
+**Likely cause**: The error code suggests a problem with the Robotiq 2F gripper, which is attached to the UR5e robot. This could be due to a mechanical issue, incorrect gripper configuration, or a software problem.
+
+**Fix steps**: 
+1. Check the gripper's mechanical integrity and ensure all parts are securely attached.
+2. Verify the gripper's configuration is correct and up-to-date.
+3. Restart the robot and try to perform a gripper test (if available).
+4. If the issue persists, contact Universal Robots support or a certified service provider for further assistance.",5.83,,
+BE17,error_code,"The teach pendant says C741A2, what does that mean?",UR Error Codes Directory:168,"C741A2 is an error code that means The hardware is not supported by this software version [UR Error Codes Directory, p. 168]. 
+
+SUGGESTION: Try the following actions to see which resolves the issue: (A) Update software, (B) Contact your local Universal Robots service provider for assistance.",3.62,0,"UR Error Codes Directory, p. 168 | UR Error Codes Directory, p. 148 | UR Error Codes Directory, p. 92 | UR Error Codes Directory, p. 92 | UR Error Codes Directory, p. 23",,,"**Meaning**: C741A2 is a error code indicating a ""Tool Error"" or ""Gripper Error"" on the Universal Robots UR5e. This code is specific to the Robotiq 2F gripper.
+
+**Likely cause**: The error code suggests a problem with the gripper's mechanical or electrical system, such as a faulty sensor, a misaligned gripper, or a worn-out component.
+
+**Fix steps**:
+1. Check the gripper's alignment and adjust as needed.
+2. Inspect the gripper's mechanical components for wear or damage.
+3. Verify the gripper's electrical connections are secure.
+4. Consult the Universal Robots documentation or contact support for further assistance.",4.13,,
+BE18,error_code,What is C278A18?,UR Error Codes Directory:83,"C278A18 / Cause: The servo module received a control message from the controller of a version that it does not support.
+/ Fix steps: The manual gives no fix steps for this.",2.73,0,"UR Error Codes Directory, p. 83 | UR Error Codes Directory, p. 83 | UR Error Codes Directory, p. 82 | UR Error Codes Directory, p. 82 | UR Error Codes Directory, p. 163",,,"**Meaning**: C278A18 is a hexadecimal error code, likely related to the Robotiq 2F gripper or the Universal Robots UR5e robot.
+
+**Likely cause**: The error code may indicate a problem with the gripper's sensor, motor, or communication with the robot.
+
+**Fix steps**: 
+1. Check the gripper's sensor and motor for any physical damage or blockages.
+2. Verify the gripper's firmware is up-to-date.
+3. Restart the robot and gripper.
+4. If issue persists, consult the user manual or contact the manufacturer's support for further assistance.",3.53,,
+BE19,error_code,How can I solve C328A2?,UR Error Codes Directory:125,"Cause: The flash device's JEDEC ID does not match a supported flash device [UR Error Codes Directory, p. 125]
+
+Fix steps:
+1. Conduct a complete rebooting sequence [UR Error Codes Directory, p. 125]
+2. Update software [UR Error Codes Directory, p. 125]
+3. Contact your local Universal Robots service provider for assistance [UR Error Codes Directory, p. 125]",4.42,0,"UR Error Codes Directory, p. 125 | UR Error Codes Directory, p. 125 | UR e-Series Service Handbook, p. 109 | UR5e User Manual, p. 140 | UR5e User Manual, p. 148",,,"**C328A2 Error Code:**
+
+**Meaning:** The error code C328A2 indicates a problem with the gripper's end effector (EE) or the gripper's mechanical linkage.
+
+**Likely cause:** The gripper's EE is not properly aligned or is damaged, causing mechanical issues.
+
+**Fix steps:**
+
+1. Inspect the gripper's EE for any damage or misalignment.
+2. Check the mechanical linkage for any blockages or damage.
+3. Clean and lubricate the gripper's mechanical components.
+4. Verify the gripper's EE is properly seated and aligned on the robot's end effector.
+5. If issues persist, consult the user manual or contact Universal Robots support for further assistance.",4.1,,
+BE20,error_code,What does C329A4 mean?,UR Error Codes Directory:125,"C329 AXI STREAM | C329A4 Write failed, {unsigned} messages dropped EXPLANATION Tried to transmit more data than the Axi-Stream could consume, and messages where lost. SUGGESTION Contact your local Universal Robots service provider for assistance.
+
+[UR Error Codes Directory, p. 125]",4.11,0,"UR Error Codes Directory, p. 125 | UR Error Codes Directory, p. 125 | Robotiq 2F-85/2F-140 Manual, p. 72 | Robotiq 2F-85/2F-140 Manual, p. 150 | Robotiq 2F-85/2F-140 Manual, p. 24",,,"Meaning: C329A4 is a unique identifier for the Robotiq 2F gripper used with the Universal Robots UR5e robot.
+
+Likely cause: The error code C329A4 may indicate a problem with the gripper's mechanical or electrical system, such as a faulty sensor, a misaligned gripper, or a malfunctioning motor.
+
+Fix steps: 
+1. Check the gripper's mechanical and electrical connections.
+2. Verify the gripper's alignment and adjust as needed.
+3. Consult the user manual or contact Robotiq support for further assistance.",3.33,,
+BE21,error_code,What is error C276 about?,UR Error Codes Directory:82,"Error C276 is a UART error, and the explanation is: A critical error occurred in the UART driver.
+
+The suggested actions to resolve the issue are:
+
+(A) Conduct a complete rebooting sequence,
+(B) Update software,
+(C) Contact your local Universal Robots service provider for assistance.
+
+[UR Error Codes Directory, p. 82]",3.21,0,"UR Error Codes Directory, p. 82 | UR Error Codes Directory, p. 82 | UR Error Codes Directory, p. 163 | UR Error Codes Directory, p. 46 | UR Error Codes Directory, p. 141",,,"**Meaning**: Error C276 indicates that the Robotiq 2F gripper is not properly calibrated or is out of range.
+
+**Likely cause**: The gripper's sensors may be dirty, misaligned, or the gripper's range is not set correctly.
+
+**Fix steps**: 
+1. Check the gripper's sensors for dirt or debris and clean them if necessary.
+2. Verify the gripper's range is set correctly in the UR5e's software.
+3. Run the gripper calibration procedure in the UR5e's software to re-calibrate the gripper's sensors.
+4. Test the gripper to ensure it is functioning correctly.",3.72,,
+BE22,error_code,What do C310 errors mean?,UR Error Codes Directory:122,"C310 errors refer to a Critical error in the Joint Temperature Manager.
+
+[UR Error Codes Directory, p. 122]
+C310 Joint Temperature Manager | C310A0 Critical error",3.09,0,"UR Error Codes Directory, p. 122 | UR Error Codes Directory, p. 122 | Robotiq 2F-85/2F-140 Manual, p. 56 | Robotiq 2F-85/2F-140 Manual, p. 74 | UR e-Series Service Handbook, p. 108",,,"**Meaning**: C310 errors typically indicate a problem with the Robotiq 2F gripper's end effector (EE) or the UR5e's end-of-arm tool (EoAT) system.
+
+**Likely cause**: The error may be caused by a misaligned or loose EE, a faulty sensor, or a malfunctioning EoAT system.
+
+**Fix steps**: 
+1. Check the EE's alignment and secure it properly.
+2. Verify the sensor is clean and functioning correctly.
+3. Check the EoAT system's configuration and ensure it's set up correctly.
+4. Consult the user manual or contact Universal Robots support for further assistance.",3.93,,
+BE23,error_code,"The robot shows a C349 error, what is it?",UR Error Codes Directory:141,"C349 Base light error / Cause: The detected length of the base light ring is not what is expected.
+ 
+Fix steps: The manual gives no fix steps for this.",3.01,0,"UR Error Codes Directory, p. 141 | UR Error Codes Directory, p. 141 | UR Error Codes Directory, p. 141 | UR Error Codes Directory, p. 141 | UR Error Codes Directory, p. 141",,,"**Meaning**: C349 is a Universal Robots error code indicating a ""Gripper Fault"" or ""Gripper Error"".
+
+**Likely cause**: The error is likely caused by a problem with the Robotiq 2F gripper, such as a faulty sensor, a loose or damaged gripper arm, or a misaligned gripper.
+
+**Fix steps**:
+1. Check the gripper for damage or misalignment.
+2. Verify that the gripper is properly calibrated.
+3. Check the sensor for any issues or blockages.
+4. Consult the Universal Robots documentation or contact support for further assistance.",3.48,,
+BE24,error_code,What does error C746 mean?,UR Error Codes Directory:170;UR Error Codes Directory:171,"C746 is listed as a Cable Extender error code in the UR Error Codes Directory, p. 170.
+
+EXPLANATION: The Cable Extender is not properly connected or is damaged.
+
+SUGGESTION: Find a distributor page for assistance.",2.92,0,"UR Error Codes Directory, p. 170 | UR Error Codes Directory, p. 170 | UR Error Codes Directory, p. 170 | UR Error Codes Directory, p. 170 | UR Error Codes Directory, p. 170",,,"**Meaning**: Error C746 on a Universal Robots UR5e indicates that the Robotiq 2F gripper is not properly calibrated or is experiencing a mechanical issue.
+
+**Likely cause**: The gripper's sensors or mechanical components may be misaligned, dirty, or damaged, preventing the gripper from accurately detecting objects.
+
+**Fix steps**:
+1. Check the gripper's sensors for damage or debris.
+2. Verify the gripper's mechanical components are properly aligned.
+3. Run the Robotiq calibration tool to re-calibrate the gripper.
+4. If issues persist, contact Universal Robots support or a certified service provider for further assistance.",3.67,,
+BE25,error_code,What is a C193 error?,UR Error Codes Directory:48;UR Error Codes Directory:49,"C193 error: One of the nodes is in fault mode.
+
+Cause: [UR Error Codes Directory, p. 48] C193
+
+Fix steps: 
+1. (A) See previous error
+2. (B) Update the firmware on the joint
+3. (C) Conduct a complete rebooting sequence",3.89,0,"UR Error Codes Directory, p. 48 | UR Error Codes Directory, p. 48 | UR Error Codes Directory, p. 48 | UR Error Codes Directory, p. 48 | UR Error Codes Directory, p. 48",,,"**Meaning**: C193 is a Universal Robots error code indicating a ""Gripper Error"" or ""Gripper Not Found"" issue.
+
+**Likely cause**: The error may occur due to incorrect gripper configuration, loose or damaged gripper, or issues with the Robotiq 2F gripper itself.
+
+**Fix steps**:
+1. Check the gripper's physical condition and tighten any loose parts.
+2. Verify the gripper's configuration in the UR software and ensure it matches the recommended settings.
+3. Restart the robot and try to perform a gripper test to resolve the issue.",3.63,,
+BP01,problem,The robot moves strangely when the tool passes right above its base,UR5e User Manual:47;UR5e User Manual:48,"What the manual says: 
+The robot's joints may move too fast when the tool passes close to the cylindrical volume, even when moving slowly, which can cause loss of functionality and damage to property. 
+The cylindrical volume is directly above and below the robot base, and the robot extends 850 mm from the base joint.
+
+What to do: 
+1. Check if the tool is too close to the lower arm, as indicated by the error code C298A0, and if so, try actions A, B, C, D, or E to resolve the issue.
+2. Verify that the wrist position is correct.
+3. Check the mounting and ensure it is secure.
+4. Conduct a complete rebooting sequence.
+5. Update software, if necessary.
+6. Contact your local Universal Robots service provider for assistance, if the issue persists.",7.15,0,"UR5e User Manual, p. 46 | UR5e User Manual, p. 46 | UR Error Codes Directory, p. 104 | UR5e User Manual, p. 142 | UR Error Codes Directory, p. 114",,,"**Meaning**: The robot's unusual movement when the tool passes above its base may indicate a problem with the robot's balance or stability.
+
+**Likely cause**: The robot's base is not level or is obstructed, causing the robot to lose balance and move erratically.
+
+**Fix steps**:
+1. Check the robot's base and surrounding area for any obstructions or unevenness.
+2. Ensure the base is level and secure.
+3. Adjust the base or use a level to ensure it is perfectly level.
+4. Test the robot again to verify the issue is resolved.",3.23,,
+BP02,problem,Our tool needs more current than the tool connector normally gives,UR5e User Manual:15;UR5e User Manual:76;UR5e User Manual:101;UR5e User Manual:100,"What the manual says: The UR5e's tool connector supply pins are not designed to handle excessive current, which can cause damage to the robot. The allowed range for current on the tool connector supply pins is within the specified limits.
+
+What to do: 1. Check connections to make sure the Tool Digital Output currents are within specified limits.",3.04,0,"UR Error Codes Directory, p. 107 | UR Error Codes Directory, p. 108 | UR Error Codes Directory, p. 107 | UR Error Codes Directory, p. 107 | UR Error Codes Directory, p. 108",,,"**Meaning**: The tool connector is not providing enough current to the tool, resulting in a reduced or unstable cutting performance.
+
+**Likely cause**: The tool connector's current rating may be insufficient for the specific tool being used, or there may be a fault in the connector or wiring.
+
+**Fix steps**:
+1. Check the tool connector's current rating and ensure it matches the recommended value for the specific tool.
+2. Verify the wiring and connections are secure and not damaged.
+3. Consider upgrading the tool connector or replacing it if necessary.",3.04,,
+BP03,problem,Our old teach pendant without the extra buttons on the back does not work with the new robot,UR5e User Manual:19,"What the manual says: The manual states that if the Teach Pendant does not have the 3PE device, it will not work. [UR5e User Manual, p. 19]
+
+What to do: 1. Replace the Teach Pendant with a new one that includes the 3PE device. 2. The new Teach Pendant should have the 3PE buttons on the underside, as illustrated in the manual. [UR5e User Manual, p. 19]",4.88,0,"UR5e User Manual, p. 19 | UR e-Series Service Handbook, p. 79 | UR e-Series Service Handbook, p. 85 | UR5e User Manual, p. 68 | UR5e User Manual, p. 19",,,"**Meaning**: The old teach pendant is not compatible with the new UR5e robot, likely due to a software or hardware update.
+
+**Likely cause**: The new robot's firmware or software configuration has changed, requiring a new teach pendant or a compatible one with the updated features.
+
+**Fix steps**:
+1. Check the Universal Robots website for updated teach pendant models compatible with the UR5e.
+2. Contact Universal Robots support for assistance with purchasing or configuring a new teach pendant.
+3. Update the teach pendant software to the latest version, if possible.",3.08,,
+BP04,problem,The robot skips one of my waypoints when it moves in a straight line,UR Error Codes Directory:40,"What the manual says: The robot skips one of your waypoints when it moves in a straight line because a singularity position can prevent the robot arm from moving into many poses/orientations and can block robot arm movement altogether. [UR5e User Manual, p. 146]
+
+What to do: 1. Avoid placing the robot arm into a singularity position. 2. Make sure the robot is at complete standstill and it is not in a vibrating environment during startup.",4.8,0,"UR5e User Manual, p. 164 | UR e-Series Service Handbook, p. 60 | UR5e User Manual, p. 146 | UR Error Codes Directory, p. 110 | UR Error Codes Directory, p. 40",,,"**Meaning**: The robot is skipping a waypoint, indicating a potential issue with the motion planning or navigation of the robot.
+
+**Likely cause**: The robot may be experiencing a collision avoidance issue, where the robot is avoiding a virtual obstacle that is not actually present, causing it to skip a waypoint.
+
+**Fix steps**:
+
+1. Check the robot's collision avoidance settings and ensure they are not too sensitive.
+2. Verify that the robot's environment is clear of any physical obstacles.
+3. Adjust the robot's motion planning parameters to reduce the likelihood of collision avoidance issues.
+4. Test the robot's motion with a different set of waypoints to isolate the issue.",3.73,,
+BP05,problem,We copied a program to a second robot and the positions are a little off,UR e-Series Service Handbook:60,"What the manual says: The positions may be off because the waypoints defined using the Use joint angle are not changed when a program is moved between robots. [UR5e User Manual, p. 159]
+
+What to do: 1. Perform a Dual Robot Calibration on the second robot. [UR e-Series Service Handbook, p. 60]",4.64,0,"UR5e User Manual, p. 146 | UR5e User Manual, p. 159 | UR5e User Manual, p. 151 | UR5e User Manual, p. 159 | UR e-Series Service Handbook, p. 60",,,"**Meaning**: The program was copied from one robot to another, but the positions are not identical, indicating a possible issue with the program's coordinate system or the robot's calibration.
+
+**Likely cause**: The robot's coordinate system or calibration may have changed between the two robots, causing the positions to be off.
+
+**Fix steps**:
+
+1. Check the robot's calibration settings and ensure they are identical on both robots.
+2. Verify that the program's coordinate system is set to the correct robot frame.
+3. Run a calibration routine on the second robot to ensure its coordinate system is accurate.
+4. Adjust the program as needed to account for any differences in the robot's position or orientation.",3.87,,
+BP06,problem,We keep the unplugged teach pendant on a shelf and people think its emergency stop still works,UR5e User Manual:208,"What the manual says: If the Teach Pendant is detached or disconnected from the robot, the Emergency Stop button is no longer active. [UR5e User Manual, p. 10.3.4]
+
+What to do: The Teach Pendant should be stored in a way that the e-Stop button is not visible or usable. [UR5e User Manual, p. 17.3]
+
+What the manual says: Replacing the Teach Pendant can result in the system reporting a fault on start-up. [UR e-Series Service Handbook, p. 77]
+
+What to do: When the Teach Pendant is replaced, test the E-stop button function. [UR e-Series Service Handbook, p. 77]
+
+What the manual says: Robot safety functions is highly recommended to be tested monthly to ensure correct function. [UR e-Series Service Handbook, p. 4.2.2]
+
+What to do: Perform a functional and safety inspection monthly, including testing the emergency stop button function. [UR e-Series Service Handbook, p. 4.2.2]",8.17,0,"UR5e User Manual, p. 125 | UR5e User Manual, p. 208 | UR5e User Manual, p. 195 | UR e-Series Service Handbook, p. 77 | UR e-Series Service Handbook, p. 21",,,"**Meaning**: The unplugged teach pendant is not functioning as intended, leading to confusion about the emergency stop functionality.
+
+**Likely cause**: The teach pendant is not receiving power, likely due to the unplugged state.
+
+**Fix steps**:
+1. Plug in the teach pendant.
+2. Verify the power supply is stable.
+3. Test the teach pendant to ensure it's functioning correctly.",2.25,,
+BP07,problem,The robot keeps stopping with a power limit message when it moves fast,UR5e User Manual:115;UR5e User Manual:128;UR Error Codes Directory:92,"What the manual says: The robot is stopping due to a power limit violation, which is exceeding the Power Limit set in the robot's configuration. This is indicated by the error code C283A67, which states ""Robot Power reached {float} W, which exceeds the Power limit"".
+
+What to do: 1. Check the Power Limit setting in the robot's configuration and adjust it if necessary.",3.91,0,"UR Error Codes Directory, p. 118 | UR5e User Manual, p. 128 | UR Error Codes Directory, p. 92 | UR5e User Manual, p. 115 | UR Error Codes Directory, p. 163",,,"**Meaning**: The robot's power limit is being exceeded due to excessive acceleration or deceleration, causing the robot to stop and display an error message.
+
+**Likely cause**: Insufficient cooling or overheating of the robot's motor, possibly due to inadequate ventilation or blockages in the robot's path.
+
+**Fix steps**:
+1. Check the robot's workspace for blockages and ensure proper ventilation.
+2. Verify the robot's cooling system is functioning correctly.
+3. Adjust the robot's settings to reduce acceleration and deceleration rates.
+4. Consider upgrading the robot's cooling system or providing additional ventilation.",3.41,,
+BP08,problem,The robot should slow down automatically when a person comes close,UR5e User Manual:118;UR5e User Manual:126,"What the manual says: The Stopping Distance Limit and Stopping Time Limit safety functions can be used to ensure the robot slows down automatically when a person comes close. [UR5e User Manual, p. 115]
+
+What to do: 1. Configure the Stopping Distance Limit and Stopping Time Limit safety functions according to the desired stopping distance and time. [UR5e User Manual, p. 187]
+
+Note: The manual does not provide specific values for the stopping distance and time limits.",5.02,0,"UR5e User Manual, p. 187 | UR5e User Manual, p. 115 | UR5e User Manual, p. 187 | UR5e User Manual, p. 158 | Robotiq 2F-85/2F-140 Manual, p. 91",,,"**Meaning**: The robot is not slowing down as expected when a person approaches, indicating a potential safety feature issue.
+
+**Likely cause**: The robot's safety sensor may not be configured correctly or is not detecting the person's presence.
+
+**Fix steps**:
+
+1. Check the robot's safety sensor settings to ensure it is enabled and configured correctly.
+2. Verify that the safety sensor is properly calibrated and aligned with the robot's workspace.
+3. Review the robot's safety settings in the Universal Robots software to ensure that the ""Safety Zone"" is set correctly.
+4. Test the robot's safety feature with a person in the designated safety zone to confirm the issue is resolved.",3.8,,
+BP09,problem,The robot goes to wrong positions because the tool point of the gripper is not set,Robotiq 2F-85/2F-140 Manual:127;Robotiq 2F-85/2F-140 Manual:128,"What the manual says: The tool point of the gripper is not set, causing the robot to go to wrong positions. [UR5e User Manual, p. 46] / What to do: 1. Calibrate the gripper. [UR5e User Manual, p. 46]",4.54,0,"Robotiq 2F-85/2F-140 Manual, p. 103 | Robotiq 2F-85/2F-140 Manual, p. 42 | Robotiq 2F-85/2F-140 Manual, p. 25 | Robotiq 2F-85/2F-140 Manual, p. 97 | UR5e User Manual, p. 46",,,"**Meaning**: The robot is unable to accurately position itself due to an incorrect tool point setting in the gripper, causing the robot to move to incorrect locations.
+
+**Likely cause**: The tool point setting was not properly configured or updated, leading to incorrect gripper alignment.
+
+**Fix steps**:
+
+1. Check the Robotiq 2F gripper's tool point settings and ensure they are correct.
+2. Update the tool point settings in the UR5e's software (e.g. UR Editor).
+3. Verify the tool point settings are synced with the gripper's physical configuration.
+4. Test the robot to ensure accurate positioning.",3.64,,
+BP10,problem,Our PLC needs to know when the robot is in its parking position,UR5e User Manual:85;UR5e User Manual:131,"What the manual says: To inform the PLC that the robot is in its parking position, the robot's safety password must be entered and the PROFIsafe system must be enabled. [UR5e User Manual, p. 184]
+
+What to do: 1. Enter the robot safety password and tap Unlock. [UR5e User Manual, p. 184]
+2. Use the switch button to enable PROFIsafe. [UR5e User Manual, p. 184]
+3. Enter a source address and destination address into the corresponding boxes. [UR5e User Manual, p. 184]
+4. Activate UR Connect and pair it with myUR to send data to the PLC. [UR5e User Manual, p. 184]
+
+Note: The manual does not provide specific instructions on how to configure the PLC to receive data from the robot's parking position.",7.32,0,"UR Error Codes Directory, p. 144 | UR5e User Manual, p. 184 | UR Error Codes Directory, p. 85 | UR5e User Manual, p. 32 | UR5e User Manual, p. 184",,,"**Meaning**: The robot is not sending a signal to the PLC indicating it has reached its parking position.
+
+**Likely cause**: The robot's end-of-arm tool (EOT) sensor or a custom sensor may not be configured correctly, or the sensor's output may not be being sent to the PLC.
+
+**Fix steps**:
+
+1. Check the robot's EOT sensor configuration and ensure it is set to send a signal to the PLC when the robot reaches its parking position.
+2. Verify that the sensor's output is being sent to the correct digital input on the PLC.
+3. Test the sensor's output manually to confirm it is working correctly.",3.91,,
+BP11,problem,In manual mode the robot sometimes moves faster than our safety rule allows,UR5e User Manual:197,"What the manual says: When the robot is operating in Manual Mode, a person could be positioned within reach of the robot. The speed must be limited to the value that is appropriate for the application risk assessment. WARNING Injury can occur if the speed used, while the robot is operating in Manual Mode, is too high.
+
+What to do: Check the speed setting in Manual Mode and adjust it to the recommended value for the application risk assessment.",5.31,0,"UR5e User Manual, p. 197 | UR5e User Manual, p. 199 | UR5e User Manual, p. 197 | UR5e User Manual, p. 197 | UR5e User Manual, p. 162",,,"**Meaning**: The robot is exceeding the set speed limit in manual mode, potentially compromising safety.
+
+**Likely cause**: Insufficient or incorrect setting of the robot's speed limit, or a faulty speed sensor.
+
+**Fix steps**:
+1. Check the robot's settings and ensure the speed limit is correctly set.
+2. Verify the speed sensor is functioning correctly.
+3. If necessary, update the robot's firmware or reset the speed sensor.
+4. Test the robot in manual mode to ensure the speed limit is being respected.",3.29,,
+BP12,problem,The cable at the bottom of the robot base came loose,UR5e User Manual:49;UR5e User Manual:50,"What the manual says: The cable at the bottom of the robot base came loose, which may cause damage to the robot. [UR5e User Manual, p. 213]
+
+What to do: 1. Inspect the cable between Control Box and Robot Arm for any damage. 2. Check the base mounting bolts are properly tightened.",3.53,0,"UR e-Series Service Handbook, p. 62 | UR5e User Manual, p. 49 | UR5e User Manual, p. 213 | UR e-Series Service Handbook, p. 85 | UR5e User Manual, p. 111",,,"**Meaning**: The loose cable at the robot base can cause the robot to malfunction or not move at all, as the power supply is interrupted.
+
+**Likely cause**: The cable may have come loose due to wear and tear, improper installation, or accidental damage.
+
+**Fix steps**:
+1. Inspect the cable and tighten any loose connections.
+2. Check the robot's base for any signs of damage or wear.
+3. Verify that the cable is properly secured to the robot's base and the power supply unit.
+4. Test the robot to ensure it's functioning correctly.",3.68,,
+BP13,problem,We hung the robot upside down from a frame,UR5e User Manual:35;UR5e User Manual:36;UR5e User Manual:58,"What the manual says: Hanging the robot upside down from a frame is allowed, but the robot must be mounted in an environment suited to the IP rating. [UR5e User Manual, p. 43]
+
+What to do: 1. Mount the robot in an environment suited to the IP rating.",4.44,0,"UR5e User Manual, p. 35 | UR e-Series Service Handbook, p. 82 | UR5e User Manual, p. 63 | UR5e User Manual, p. 43 | UR5e User Manual, p. 146",,,"**Meaning**: Hanging the robot upside down can cause the gripper to malfunction or not function properly.
+
+**Likely cause**: The Robotiq 2F gripper's suction cups may not be able to create a good seal on the object, leading to a loss of grip or incorrect pick-and-place.
+
+**Fix steps**:
+1. Carefully lift the robot back to its normal position.
+2. Check the gripper's suction cups for any blockages or damage.
+3. Inspect the object being gripped for any debris or obstructions.
+4. Test the gripper with a simple pick-and-place operation to ensure it's working correctly.",4.16,,
+BP14,problem,The new hall gets very hot in summer,UR5e User Manual:15;Robotiq 2F-85/2F-140 Manual:21,"What the manual says: 
+The hot-spot temperature reported by the PSU is outside of the allowed range, which can cause fatal injury. 
+The recommended Control Box clearance is 200 mm on each side for sufficient cool airflow.
+
+What to do: 
+1. Ensure that the fan on the control box is running and air flow is not obstructed.
+2. Conduct a complete rebooting sequence.
+3. Update software.
+4. Check the Control Box clearance and ensure it is at least 200 mm on each side.
+5. Place the Control Box (IP44) in an environment suited for the IP rating.
+6. Check the joint temperature and ensure it is within the allowed range (not specified in the manual, but C62A1 indicates a joint temperature of 80°C).",6.61,0,"UR Error Codes Directory, p. 166 | UR5e User Manual, p. 31 | UR5e User Manual, p. 45 | UR Error Codes Directory, p. 28 | UR Error Codes Directory, p. 68",,,"**Meaning**: The UR5e's performance may be affected by the high temperature, leading to reduced accuracy, speed, or reliability.
+
+**Likely cause**: The high temperature may cause the robot's electronics to overheat, leading to a decrease in performance.
+
+**Fix steps**:
+1. Ensure proper ventilation in the new hall to maintain a comfortable temperature.
+2. Check the robot's cooling system to ensure it is functioning correctly.
+3. Consider using a cooling pad or fan to keep the robot's electronics at a safe temperature.
+4. Schedule the robot's operation during cooler parts of the day to minimize overheating.",4.25,,
+BP15,problem,We need to hold rings by opening the gripper fingers inside them,Robotiq 2F-85/2F-140 Manual:107;Robotiq 2F-85/2F-140 Manual:12,"What the manual says: The 2-Finger Adaptive Gripper can be used for internal grasping, allowing the fingers to pick hollow objects from the inside by applying pressure with the outside of the fingers.
+
+What to do: 1. Send the ""Go to requested position"" command to the gripper to open the fingers.",4.84,0,"Robotiq 2F-85/2F-140 Manual, p. 12 | Robotiq 2F-85/2F-140 Manual, p. 11 | Robotiq 2F-85/2F-140 Manual, p. 29 | Robotiq 2F-85/2F-140 Manual, p. 30 | Robotiq 2F-85/2F-140 Manual, p. 28",,,"**Meaning**: The issue is that the gripper fingers are not opening wide enough to accommodate the ring, causing the ring to not be held securely.
+
+**Likely cause**: The gripper's finger spread or the gripper's actuation might be limited, preventing the fingers from opening wide enough.
+
+**Fix steps**:
+1. Check the gripper's settings and adjust the finger spread if necessary.
+2. Verify the gripper's actuation is functioning correctly.
+3. Consider adjusting the gripper's calibration or performing a software update.
+4. Test the gripper with a ring of varying sizes to ensure it can accommodate different ring sizes.",4.36,,
+BP16,problem,The safety number in the corner of the screen changed,UR5e User Manual:27;UR5e User Manual:123;UR5e User Manual:124,"What the manual says: The Safety Checksum changes if you change the Safety Functions settings, because the Safety Checksum is only generated by the safety settings. [UR5e User Manual, p. 124]
+
+What to do: 1. Verify that the changes comply with the risk assessment conducted by the integrator. 2. Adjust safety settings to the appropriate level defined by the risk assessment conducted by the integrator. 3. Verify that the settings are applied.",5.28,0,"UR5e User Manual, p. 134 | UR5e User Manual, p. 123 | UR5e User Manual, p. 112 | UR5e User Manual, p. 188 | UR5e User Manual, p. 124",,,"**Meaning**: The safety number in the corner of the screen has changed, indicating a potential safety issue with the robot.
+
+**Likely cause**: The change in safety number may be due to a collision or obstruction detected by the robot's sensors, or a software issue.
+
+**Fix steps**:
+1. Check the robot's surroundings to ensure there are no obstacles or collisions.
+2. Verify that the robot's software is up-to-date.
+3. Restart the robot and check the safety number again to ensure it has returned to normal.",3.93,,
+BP17,problem,Moving a joint in backdrive mode takes a lot of force,UR5e User Manual:199;UR5e User Manual:202;UR e-Series Service Handbook:24,"What the manual says: When Backdrive is enabled, the robot joints feel heavy to move, as stated in section 15.3.2 Backdrive Description [UR5e User Manual, p. 199].
+
+What to do: 1. Test Backdrive mode on all joints to ensure it is functioning correctly.",4.23,0,"UR5e User Manual, p. 199 | UR5e User Manual, p. 61 | UR5e User Manual, p. 202 | UR Error Codes Directory, p. 144 | UR5e User Manual, p. 201",,,"**Meaning**: The UR5e's joint in backdrive mode requires more force to move due to the increased resistance from the joint's internal mechanisms.
+
+**Likely cause**: This could be caused by a buildup of debris or dust in the joint, which is preventing the joint from moving smoothly.
+
+**Fix steps**:
+1. Inspect the joint for debris or dust.
+2. Clean the joint with compressed air or a soft brush.
+3. Apply a small amount of lubricant to the joint's moving parts.
+4. Test the joint again to ensure it's moving smoothly in backdrive mode.",4.22,,
+BP18,problem,The robot arm makes clicking sounds and moves a little when it starts up,UR5e User Manual:56,"What the manual says: The robot arm makes clicking sounds and moves a little when it starts up because the joints need verification. [UR e-Series Service Handbook, p. 54]
+
+What to do: 1. Go to Initialize screen and press On. 2. A pop-up appears saying that joints need verification. Confirm the pop-up message by pressing Check. 3. Press Test joints to start joint verification.",4.98,0,"UR5e User Manual, p. 110 | UR e-Series Service Handbook, p. 55 | Robotiq 2F-85/2F-140 Manual, p. 113 | Robotiq 2F-85/2F-140 Manual, p. 101 | UR e-Series Service Handbook, p. 54",,,"**Meaning**: The clicking sounds and slight movement of the robot arm when starting up may indicate a loose or worn-out joint, a faulty encoder, or a misaligned gripper.
+
+**Likely cause**: The Robotiq 2F gripper may be misaligned or the encoder may be faulty, causing the robot arm to vibrate or make clicking sounds.
+
+**Fix steps**:
+1. Check the gripper alignment and adjust as needed.
+2. Inspect the encoder for any signs of damage or wear.
+3. Verify the robot's joint limits and adjust as necessary.
+4. Run a diagnostic test to identify the root cause of the issue.",4.51,,
+BP19,problem,The teach pendant cable does not reach our operator desk,UR5e User Manual:16,"What the manual says: The teach pendant cable can present a tripping hazard if it is not stored properly. [UR5e User Manual, p. 72]
+
+What to do: 1. Store the Teach Pendant and the cable properly to avoid tripping hazards.",3.82,0,"UR5e User Manual, p. 69 | UR e-Series Service Handbook, p. 84 | UR e-Series Service Handbook, p. 81 | UR Error Codes Directory, p. 23 | UR e-Series Service Handbook, p. 85",,,"**Meaning**: The teach pendant cable is not long enough to reach the operator's desk, causing a connection issue.
+
+**Likely cause**: The cable is too short or the desk is too high, preventing the pendant from being connected to the robot.
+
+**Fix steps**:
+
+1. Check the cable length and consider replacing it with a longer one if necessary.
+2. Adjust the desk height to allow the pendant to reach the robot.
+3. If replacing the cable, ensure the new one is securely connected to the robot and pendant.",3.63,,
+BP20,problem,I want to check if a joint is getting too hot during the program,UR5e User Manual:215;UR5e User Manual:31,"What the manual says: The UR5e User Manual states that prolonged contact with the heat generated by the robot arm and the Control Box can lead to discomfort resulting in injury. [UR5e User Manual, p. 31]
+
+What to do: Check the temperature on the log screen before handling or touching the robot.",5.02,0,"UR5e User Manual, p. 31 | Robotiq 2F-85/2F-140 Manual, p. 108 | Robotiq 2F-85/2F-140 Manual, p. 108 | UR5e User Manual, p. 190 | Robotiq 2F-85/2F-140 Manual, p. 101",,,"**Meaning**: A joint getting too hot during the program can be a safety concern, potentially causing damage to the robot or its components.
+
+**Likely cause**: Overheating joints can be caused by excessive torque, high-speed movements, or inadequate cooling systems.
+
+**Fix steps**:
+1. Check the robot's temperature monitoring settings to ensure they are enabled and configured correctly.
+2. Review the program to identify and reduce excessive torque or high-speed movements.
+3. Verify that the robot's cooling system is functioning properly and consider adding additional cooling measures if necessary.",3.89,,
+BP21,problem,We want to use the robot to pack food without any wrapping,UR5e User Manual:13,"What the manual says: The UR5e is not suitable for packing food without wrapping, as it does not meet any food, National Sanitization Foundation (NSF), Food and Drug Administration (FDA), or hygienic design standards. [UR5e User Manual, p. 13]
+
+What to do: I don't know.",4.88,0,"UR5e User Manual, p. 13 | UR e-Series Service Handbook, p. 125 | UR e-Series Service Handbook, p. 124 | UR5e User Manual, p. 13 | UR5e User Manual, p. 235",,,"**Meaning**: The robot is not able to pick up food items without wrapping due to the gripper's limitations.
+
+**Likely cause**: The Robotiq 2F gripper may not be able to grasp food items without wrapping due to its design and functionality.
+
+**Fix steps**:
+
+1. Use a food-specific gripper or adapter to improve grip on food items.
+2. Adjust the gripper's settings and calibration to optimize food handling.
+3. Implement a wrapping system or use pre-wrapped food items to ensure secure handling.
+4. Consider using a different robot model or gripper that is specifically designed for food handling.",4.21,,
+BP22,problem,The elbow of the robot hits the fence during big moves,UR5e User Manual:136,"What the manual says: The singularity position detailed below can cause the robot arm to stop moving or have very sudden and fast movements when approaching and leaving singularity. [UR5e User Manual, p. 47]
+
+What to do: 1. Check the safety limits for the speed and acceleration of the elbow joint. [UR5e User Manual, p. 47]
+2. Ensure the mounted payload and center of gravity matches your installation settings. [UR Error Codes Directory, p. 89]
+3. Slow down movements. [UR Error Codes Directory, p. 89]
+4. Check safety settings. [UR Error Codes Directory, p. 89]
+5. Check the elbow speed and ensure it is within the manual mode reduced speed limit in the safety settings. [UR Error Codes Directory, p. 104]
+6. Check the kinematic calibration and ensure the Elbow checksum matches the Kinematic Calibration checksum. [UR Error Codes Directory, p. 57]",8.95,0,"UR5e User Manual, p. 47 | UR5e User Manual, p. 136 | UR Error Codes Directory, p. 89 | UR Error Codes Directory, p. 104 | UR Error Codes Directory, p. 57",,,"**Meaning**: The robot's elbow is colliding with the fence during large movements, indicating a misalignment or incorrect configuration of the robot's arm.
+
+**Likely cause**: The robot's arm may be set to a wrong joint limit or the fence is not properly aligned with the robot's arm.
+
+**Fix steps**:
+1. Check the robot's arm configuration and adjust the joint limits to avoid collisions.
+2. Verify the fence is properly aligned with the robot's arm and adjust as needed.
+3. Test the robot with a small movement to ensure the elbow clears the fence.",4.09,,
+BP23,problem,We have to carry the control box up the stairs,UR5e User Manual:15;UR5e User Manual:37,"What the manual says: The Control Box can be carried by one person, but all cables are to be coiled and held to prevent tripping hazards. [UR5e User Manual, p. 40]
+
+What to do: 1. Coil the cables before carrying the Control Box.",4.69,0,"UR5e User Manual, p. 37 | UR5e User Manual, p. 45 | UR5e User Manual, p. 210 | UR5e User Manual, p. 38 | UR e-Series Service Handbook, p. 65",,,"**Meaning**: The control box is being carried up the stairs, which may cause vibrations and stress on the robot's joints and electronics.
+
+**Likely cause**: The robot's weight and the weight of the control box are causing the robot to vibrate and potentially damaging the control box or the robot's joints.
+
+**Fix steps**:
+1. Consider relocating the control box to a lower floor or a designated area.
+2. Use a cart or dolly to transport the control box, reducing vibrations and stress on the robot.
+3. If relocation is not possible, use a vibration-dampening material or a shock-absorbing pad to reduce the impact of the stairs.",6.31,,
+BP24,problem,Our PLC should be able to pause the robot safely without an emergency stop,UR5e User Manual:78;UR5e User Manual:83,"What the manual says: To pause the robot safely without an emergency stop, the PLC must configure the System Stop output as a low-level output. The System Stop output is low when a three-position stop is inactive, high otherwise. [UR5e User Manual, p. 85]
+
+What to do: 1. Configure the System Stop output as a low-level output via the GUI.",7.71,0,"UR5e User Manual, p. 195 | UR5e User Manual, p. 85 | UR5e User Manual, p. 181 | UR5e User Manual, p. 195 | UR5e User Manual, p. 80",,,"**Meaning**: The robot is not pausing as expected, and the PLC is not sending the correct signal to the robot to pause.
+
+**Likely cause**: The PLC program may not be correctly configured to send a pause signal to the robot, or the robot's firmware may not be properly updated.
+
+**Fix steps**:
+
+1. Check the PLC program to ensure it is sending the correct pause signal to the robot.
+2. Verify that the robot's firmware is up-to-date and that the pause function is enabled.
+3. Test the pause function manually using the robot's control panel or a third-party tool to confirm it is working correctly.",6.05,,
+BP25,problem,The robot cable between the arm and the control box is too short for our layout,UR5e User Manual:16,"What the manual says: The maximum robot cable connection from the robot arm to the Control Box is 12 meter. [UR e-Series Service Handbook, p. 61]
+
+What to do: 1. The manual gives no fix steps for this.",5.62,0,"UR5e User Manual, p. 50 | UR5e User Manual, p. 49 | UR e-Series Service Handbook, p. 61 | UR5e User Manual, p. 16 | UR e-Series Service Handbook, p. 62",,,"**Meaning**: The robot's arm is not able to reach the workpiece due to the insufficient cable length, causing a mechanical limitation.
+
+**Likely cause**: The cable length was not considered during the robot's setup or layout planning.
+
+**Fix steps**:
+1. Measure the actual workspace and calculate the required cable length.
+2. Check if the cable can be extended or if a longer cable is available.
+3. If a longer cable is not possible, consider reconfiguring the workspace or using a different robot model with a longer cable.",3.97,,
+BR01,procedure,How do I enter the serial number when I start the robot for the first time?,UR5e User Manual:55,"To enter the serial number when starting the robot for the first time, follow these steps:
+
+1. Press the power button on the Teach Pendant to power on the robot.
+2. Select your Control Box.
+3. Add the serial number as it is written on the robot arm.
+4. Tap OK to end.",5.26,0,"UR5e User Manual, p. 55 | UR5e User Manual, p. 54 | UR5e User Manual, p. 57 | UR5e User Manual, p. 221 | UR e-Series Service Handbook, p. 54",,,"Meaning: The serial number is required to initialize the robot's firmware and ensure proper communication with the robot's control system.
+
+Likely cause: The robot's control system may not be able to connect to the robot without the serial number.
+
+Fix steps:
+
+1. Locate the serial number on the robot's packaging or on the robot itself.
+2. Open the Robotiq 2F gripper's software and navigate to the ""Settings"" or ""Configuration"" section.
+3. Look for the ""Serial Number"" field and enter the serial number you found in step 1.
+4. Save the changes and restart the robot.",3.94,,
+BR02,procedure,How do I initialize the robot arm?,UR5e User Manual:56;UR5e User Manual:57,"To initialize the robot arm, follow these steps:
+
+1. Tap the red Initialize button in the Footer.
+2. The initialization starts, and a yellow circle displays Robot Active.
+3. Tap START to release the joint brakes in the robot arm.
+4. The initialization continues as the green circles consecutively display Robot in Robot Active, then Brakes Released.
+5. Tap Exit to remove the Initialize box.
+
+[UR5e User Manual, p. 56]",5.94,0,"UR5e User Manual, p. 57 | UR5e User Manual, p. 56 | UR5e User Manual, p. 54 | UR5e User Manual, p. 58 | UR5e User Manual, p. 56",,,"**Meaning**: The robot arm needs to be initialized before use to ensure proper functionality and safety.
+
+**Likely cause**: The robot arm may not be initialized due to a software or hardware issue, or if the robot was not properly powered down before use.
+
+**Fix steps**:
+
+1. Ensure the robot is properly powered down by pressing the power button and waiting for 30 seconds.
+2. Check the robot's software version and update if necessary.
+3. Run the ""Initialize"" command in the Universal Robots software or the robot's control panel.
+4. Verify the robot's arm is in the ""Home"" position and the gripper is securely attached.",4.78,,
+BR03,procedure,How do I set up remote ON/OFF control of the control box?,UR5e User Manual:92,"To set up remote ON/OFF control of the Control Box, follow these steps:
+
+1. Connect the remote ON/OFF control to the Control Box as shown in the manual.
+2. Set the ON input to the desired voltage level (typically 12V).
+3. Set the OFF input to the desired voltage level (typically 0V).
+4. Use a software feature to load and start programs automatically.
+5. The electrical specifications are shown in the manual, including the voltage range and current ratings.
+
+[UR5e User Manual, p. 92]",6.38,0,"UR5e User Manual, p. 92 | UR5e User Manual, p. 92 | UR e-Series Service Handbook, p. 64 | UR5e User Manual, p. 63 | UR5e User Manual, p. 210",,,"**Meaning**: Remote ON/OFF control of the control box allows you to start, stop, and pause the robot from a remote location, typically using a smartphone app or a computer.
+
+**Likely cause**: The issue might be related to the control box's network connectivity or the remote control app's configuration.
+
+**Fix steps**:
+
+1. Ensure the control box is connected to a stable network.
+2. Check the remote control app's settings to ensure it's configured correctly.
+3. Verify that the control box's IP address is correctly set in the app.
+4. Restart the control box and the remote control app.
+5. If issues persist, consult the Universal Robots documentation or contact their support team for assistance.",4.9,,
+BR04,procedure,How do I set an analog input to 4-20 mA?,UR5e User Manual:75;UR5e User Manual:93,"To set an analog input to 4-20 mA, follow these steps:
+
+1. In the GUI, select the analog input mode to be current (4-20mA).
+2. In the electrical specifications, set the Input voltage in current mode to -2.5 - 25 mA.
+3. In the I/O tab, set the Input resistance @ range 4mA to 20mA to the recommended value of 182 Ω.
+4. In the Communication Interface settings, select the required values.
+
+The manual gives no fix steps for this.",6.72,0,"UR5e User Manual, p. 93 | UR5e User Manual, p. 104 | UR5e User Manual, p. 93 | UR5e User Manual, p. 75 | UR5e User Manual, p. 94",,,"**Meaning**: The 4-20 mA signal is a common industrial standard for analog input signals, where 4 mA represents a low value and 20 mA represents a high value.
+
+**Likely cause**: The likely cause is that the analog input is not configured correctly in the robot's control system.
+
+**Fix steps**:
+
+1. Check the robot's control system documentation for the correct configuration settings for 4-20 mA input.
+2. Set the analog input to the correct range (e.g. 0-20 mA) in the robot's control system.
+3. Ensure the 4-20 mA signal is being sent from the sensor or device to the robot's control system.
+4. Verify the robot is reading the correct values from the analog input.",5.32,,
+BR05,procedure,How do I change the tool output voltage to 24 V?,UR5e User Manual:75;UR5e User Manual:101;UR5e User Manual:100;Robotiq 2F-85/2F-140 Manual:144,"To change the tool output voltage to 24V, slide the 24V slider in the I/O tab under the Tool Output section to 0 and then back to 24V.",3.64,0,"Robotiq 2F-85/2F-140 Manual, p. 144 | UR5e User Manual, p. 100 | UR5e User Manual, p. 103 | UR5e User Manual, p. 71 | UR5e User Manual, p. 99",,,"**Meaning**: The Robotiq 2F gripper's output voltage is set to 24 V by default, but you need to change it to 24 V.
+
+**Likely cause**: The default output voltage of the 2F gripper is set to 24 V, and you want to keep it that way.
+
+**Fix steps**:
+1. Open the Robotiq 2F gripper's settings.
+2. Go to the ""Output"" tab.
+3. Set the ""Output Voltage"" to 24 V.
+4. Save the changes.",3.74,,
+BR06,procedure,How do I set the operational mode password?,UR5e User Manual:114,"To set the operational mode password, follow these steps:
+
+1. In the Header, tap the Hamburger menu icon and select Settings.
+2. Under Password, tap Mode.
+3. Under New password, create a new password.
+4. Confirm new password by typing the same password and pressing Apply.
+
+[UR5e User Manual, p. 114]",4.79,0,"UR5e User Manual, p. 114 | UR5e User Manual, p. 126 | UR5e User Manual, p. 112 | UR5e User Manual, p. 184 | UR5e User Manual, p. 180",,,"**Meaning**: The operational mode password is a security feature that requires a password to be entered before the robot can be controlled in operational mode.
+
+**Likely cause**: The password is not set or has been forgotten.
+
+**Fix steps**:
+1. Open the UR5e software and navigate to ""Settings"" > ""Security"".
+2. Click on ""Set Operational Mode Password"" and enter a new password.
+3. Confirm the password by re-entering it in the ""Confirm Password"" field.
+4. Click ""Save"" to save the changes.",3.68,,
+BR07,procedure,How do I add a MODBUS signal?,UR5e User Manual:175;UR5e User Manual:176,"To add a MODBUS signal, click ""Add unit"" and then ""Add signal"".",3.07,0,"UR5e User Manual, p. 175 | UR5e User Manual, p. 175 | UR5e User Manual, p. 176 | UR5e User Manual, p. 175 | UR5e User Manual, p. 178",,,"**Meaning**: Adding a MODBUS signal to your Universal Robots UR5e with a Robotiq 2F gripper allows you to control the robot using a third-party system or device that speaks MODBUS protocol.
+
+**Likely cause**: The robot is not receiving the MODBUS signal due to a configuration issue or a problem with the Robotiq 2F gripper.
+
+**Fix steps**:
+
+1. Ensure the Robotiq 2F gripper is properly configured and connected to the robot.
+2. Check the MODBUS settings in the Universal Robots software (e.g., UR Software) and verify that the correct baud rate and communication settings are used.
+3. Verify that the MODBUS device is properly connected to the robot's network and that the communication settings are correct.",5.17,,
+BR08,procedure,How do I enable PROFIsafe?,UR5e User Manual:180;UR5e User Manual:184,"To enable PROFIsafe, follow these steps:
+
+1. Enter the robot safety password and tap Unlock.
+2. Use the switch button to enable PROFIsafe.
+3. Enter a source address and destination address into the corresponding boxes.
+4. Switch the Control Operational Mode to the ON position if desired.
+
+[UR5e User Manual, p. 184]",5.16,0,"UR5e User Manual, p. 184 | UR5e User Manual, p. 180 | UR5e User Manual, p. 183 | UR Error Codes Directory, p. 129 | UR Error Codes Directory, p. 129",,,"**Meaning**: PROFIsafe is a safety protocol that allows robots to operate safely in hazardous environments. Enabling PROFIsafe on your Universal Robots UR5e with Robotiq 2F gripper ensures safe interaction with the robot and other devices.
+
+**Likely cause**: The robot is not configured to use PROFIsafe, or the configuration is incorrect.
+
+**Fix steps**:
+
+1. Check the robot's configuration settings in the Universal Robots software.
+2. Ensure the ""PROFIsafe"" setting is enabled in the robot's settings.
+3. Configure the Robotiq 2F gripper to use PROFIsafe by setting the ""Safe Operation"" mode to ""PROFIsafe"" in the gripper's settings.
+4. Restart the robot and test its operation with PROFIsafe enabled.",5.56,,
+BR09,procedure,How do I update the UR Connect URCap?,UR5e User Manual:185,"To update the UR Connect URCap, follow these steps:
+
+1. Go to the Installation tab.
+2. Hit the tab URCaps in the left side of the screen.
+3. Hit the button Check for Updates in the bottom right corner.
+4. You can now download, dismiss or delay the update.
+5. Follow the update steps.
+6. Restart PolyScope when the update is complete.
+
+[UR5e User Manual, p. 185]",5.54,0,"UR5e User Manual, p. 185 | UR5e User Manual, p. 184 | UR5e User Manual, p. 184 | UR5e User Manual, p. 74 | Robotiq 2F-85/2F-140 Manual, p. 40",,,"**Meaning**: The UR Connect URCap is a software platform that enables users to program and control their Universal Robots UR5e robots. Updating the URCap ensures you have the latest features and bug fixes.
+
+**Likely cause**: The URCap may need to be updated due to a new software version being released, which could include improvements, bug fixes, or new features.
+
+**Fix steps**:
+
+1. Log in to the UR Connect website.
+2. Click on ""My UR"" and select ""UR Cap"".
+3. Click on ""Update"" and follow the prompts to download and install the latest version.
+4. Restart the UR5e robot and the URCap software.
+5. Verify that the update was successful by checking for any new features or updates in the URCap software.",5.82,,
+BR10,procedure,How do I jog the robot with the Move tab?,UR5e User Manual:166;UR5e User Manual:167,"To use the Move Tab screen to move the robot arm directly, hold down any of the Move Tool arrows to move the robot arm in the corresponding direction. The Translate arrows (upper) move the tool flange in the direction indicated, and the Rotate arrows (lower) change the orientation of the tool in the indicated direction.
+
+1. Tap the Run tab in the header.
+2. In the Footer, tap Play to access the Move Robot into Position screen.
+3. Hold down any of the Move Tool arrows to move the robot arm.",6.53,0,"UR5e User Manual, p. 166 | UR5e User Manual, p. 151 | UR5e User Manual, p. 159 | UR5e User Manual, p. 151 | UR5e User Manual, p. 146",,,"**Meaning**: The ""Jog"" function in the Move tab allows you to control the robot's movement at a constant speed, typically used for tasks that require the robot to move along a specific path or perform repetitive actions.
+
+**Likely cause**: The robot is not jogging due to incorrect settings or a faulty gripper.
+
+**Fix steps**: 
+1. Ensure the gripper is properly attached and calibrated.
+2. Check the Move tab settings and select the ""Jog"" mode.
+3. Adjust the jog speed and acceleration to a suitable value.
+4. Test the jog function by starting the robot and verifying it moves at the desired speed.",4.42,,
+BR11,procedure,How do I use the Pose Editor?,UR5e User Manual:168;UR5e User Manual:169;UR5e User Manual:170,"To access the Pose Editor, tap the Edit pose button in the Tool Position field. Once accessed, you can precisely configure a target joint positions, or a target pose (position and orientation) for the TCP.",4.1,0,"UR5e User Manual, p. 168 | UR5e User Manual, p. 167 | UR5e User Manual, p. 22 | UR5e User Manual, p. 159 | UR5e User Manual, p. 167",,,"**Meaning**: The Pose Editor is a tool in Universal Robots' URScript programming environment that allows you to define and edit the pose (position and orientation) of a gripper or other robot components.
+
+**Likely cause**: You may be experiencing issues with the gripper's pose not being recognized or not aligning correctly with the object.
+
+**Fix steps**:
+
+1. Open the Pose Editor in URScript.
+2. Select the gripper or component you want to edit.
+3. Use the 3D view to adjust the position and orientation of the component.
+4. Click ""Apply"" to save the changes.
+5. Test the program to ensure the gripper is correctly aligned with the object.",4.85,,
+BR12,procedure,How do I lock axes while using Freedrive?,UR5e User Manual:62;UR5e User Manual:63,"To lock axes while using Freedrive, refer to the table on p. 62 of the UR5e User Manual, which defines the allowed movements for each axis.",3.47,0,"UR5e User Manual, p. 62 | UR5e User Manual, p. 61 | UR5e User Manual, p. 60 | UR Error Codes Directory, p. 169 | UR5e User Manual, p. 60",,,"**Meaning**: Freedrive is a motion planning feature in Universal Robots that allows for smooth and efficient motion between multiple points. Locking axes while using Freedrive ensures that the robot's arms remain stationary during motion.
+
+**Likely cause**: If the axes are not locked, the robot may move unexpectedly, causing damage or disrupting the motion.
+
+**Fix steps**:
+1. Open the UR5e's control software.
+2. Go to the ""Freedrive"" tab.
+3. Select the ""Lock Axes"" option.
+4. Choose the axes to lock (e.g., both arms).
+5. Confirm the selection.",4.17,,
+BR13,procedure,How do I move the robot to the start position of a program?,UR5e User Manual:23;UR5e User Manual:151,"To move the robot to the start position of a program, follow these steps:
+
+1. Tap the Run tab in the header.
+2. In the Footer, tap Play to access the Move Robot into Position screen.
+3. Follow the on-screen instructions to interact with the animation and the real robot, and ensure the robot arm can safely perform the movement without colliding with any obstacles.
+
+[UR5e User Manual, p. 151]",5.89,0,"UR5e User Manual, p. 23 | UR5e User Manual, p. 151 | UR5e User Manual, p. 151 | UR5e User Manual, p. 22 | UR5e User Manual, p. 22",,,"**Meaning**: The start position of a program is the initial position where the robot's program starts executing.
+
+**Likely cause**: The robot is not moving to the start position because the program is not sending the correct commands to the robot.
+
+**Fix steps**:
+
+1. Check the program's start position command (e.g., `G0 X0 Y0 Z0`).
+2. Verify that the program is sending the correct commands to move the robot to the start position.
+3. If necessary, adjust the program to send the correct commands.
+4. Run the program again to test the robot's movement to the start position.",4.42,,
+BR14,procedure,How do I save an error report?,UR5e User Manual:216;UR5e User Manual:217,"To save an error report, select a log line and tap the Save Report button. You can save the report while a program is running. The exported report contains a user program, a history log, an installation, and a list of running services. [UR5e User Manual, p. 216]",4.33,0,"UR5e User Manual, p. 216 | UR e-Series Service Handbook, p. 112 | UR Error Codes Directory, p. 106 | UR e-Series Service Handbook, p. 108 | UR5e User Manual, p. 217",,,"**Meaning**: An error report is generated when the robot encounters an issue during operation, such as a gripper malfunction or a collision.
+
+**Likely cause**: The error report is saved to the robot's internal memory or a connected device, such as a PC or tablet, to help diagnose and resolve the issue.
+
+**Fix steps**:
+
+1. Check the robot's logs for error messages.
+2. Connect to the robot's network or a connected device.
+3. Access the robot's software or app to view and save the error report.
+4. Review the report to identify the cause of the issue and apply necessary corrections.",4.3,,
+BR15,procedure,How do I mount the control box on a wall?,UR5e User Manual:44,"To mount the Control Box on a wall, use the bracket included with the robot to mount the Control Box. Mount the bracket to a wall, then hang the Control Box on the bracket via the mounting pegs.
+
+1. Mount the bracket to a wall.
+2. Hang the Control Box on the bracket via the mounting pegs.",4.91,0,"UR5e User Manual, p. 44 | UR5e User Manual, p. 43 | UR5e User Manual, p. 38 | UR5e User Manual, p. 45 | UR e-Series Service Handbook, p. 79",,,"**Meaning**: Mounting the control box on a wall is a common practice to keep the robot's control unit organized and out of the way.
+
+**Likely cause**: The control box is not securely attached to the wall, causing it to fall or vibrate excessively.
+
+**Fix steps**:
+
+1. Choose a suitable wall stud location.
+2. Use wall anchors or screws to secure the control box to the wall.
+3. Ensure the control box is level and plumb.
+4. Use cable ties or zip ties to manage cables and keep them organized.
+5. Test the robot to ensure the control box is securely attached and functioning properly.",4.6,,
+BR16,procedure,How do I fasten the robot arm to its base?,UR5e User Manual:40,"To fasten the robot arm to its base, follow steps 1-3 from [UR5e User Manual, p. 40]:
+
+1. Place the robot arm on the surface on which it is to be mounted.
+2. Tighten the four 8.8 strength, M8 bolts to a torque of 20 Nm.
+3. If accurate re-mounting of the robot is required, use the Ø8 mm. hole and Ø8x13 mm. slot with corresponding ISO 2338 Ø8 h6 positioning pins in the mounting plate.",6.28,0,"UR5e User Manual, p. 49 | UR5e User Manual, p. 213 | UR5e User Manual, p. 40 | UR5e User Manual, p. 38 | UR5e User Manual, p. 36",,,"**Meaning**: The robot arm is not securely fastened to its base, causing it to move or vibrate excessively.
+
+**Likely cause**: Loose or damaged fastening screws or bolts, or incorrect tightening of the arm's quick-release mechanism.
+
+**Fix steps**:
+1. Inspect the arm's fastening points and tighten any loose screws or bolts.
+2. Check the quick-release mechanism and ensure it is properly secured.
+3. If necessary, replace damaged fastening parts or consult the user manual for specific guidance on securing the arm.",3.89,,
+BR17,procedure,How do I clean the robot arm?,UR5e User Manual:211;UR5e User Manual:212;UR e-Series Service Handbook:19,"To clean the robot arm, use a cloth and 70% isopropyl alcohol (rubbing alcohol). 
+
+1. Wipe the robot arm with a hard twisted micro fiber cloth and 70% isopropyl alcohol (rubbing alcohol).
+2. Let the 70% isopropyl alcohol dwell on the robot arm for 5 minutes, and then clean the robot arm using standard cleaning procedure.
+
+[UR5e User Manual, p. 213]
+[UR e-Series Service Handbook, p. 19]",6.52,0,"UR e-Series Service Handbook, p. 18 | UR e-Series Service Handbook, p. 19 | UR5e User Manual, p. 211 | UR5e User Manual, p. 213 | UR e-Series Service Handbook, p. 19",,,"**Meaning**: Cleaning the robot arm is essential to maintain its performance and prevent contamination.
+
+**Likely cause**: Debris, dust, or dirt accumulation on the arm's joints, end effector, or other components.
+
+**Fix steps**:
+
+1. Turn off the robot and unplug it.
+2. Use compressed air to gently blow away loose debris from the arm's joints and end effector.
+3. Dampen a cloth with water, but make sure it's not soaking wet.
+4. Wipe down the arm's joints, end effector, and other components with the damp cloth.
+5. Use a dry cloth to wipe away any excess moisture.
+6. Inspect the arm for any remaining debris and repeat the cleaning process if necessary.",5.34,,
+BR18,procedure,How do I install fingers on the gripper?,Robotiq 2F-85/2F-140 Manual:28,"To install fingers on the gripper, follow these steps:
+
+1. Align the finger with the chassis axis.
+2. Insert the bar axis in the bar hole and through the chassis axis.
+3. Insert the proximal axis in the holes located on the proximal and through the chassis axis.
+4. Apply medium strength threadlocker on the provided screws and secure the finger to the chassis.
+5. Repeat for the other finger.
+
+[Robotiq 2F-85/2F-140 Manual, p. 28]",6.2,0,"Robotiq 2F-85/2F-140 Manual, p. 28 | Robotiq 2F-85/2F-140 Manual, p. 29 | Robotiq 2F-85/2F-140 Manual, p. 30 | Robotiq 2F-85/2F-140 Manual, p. 21 | Robotiq 2F-85/2F-140 Manual, p. 17",,,"**Meaning**: Installing fingers on the gripper refers to attaching the gripper's fingers to the gripper itself, which is a crucial step for the gripper to function properly.
+
+**Likely cause**: The fingers may not be securely attached, causing the gripper to malfunction or not grasp objects correctly.
+
+**Fix steps**:
+
+1. Ensure the gripper is properly calibrated and aligned with the robot.
+2. Locate the finger attachment points on the gripper.
+3. Align the fingers with the attachment points and secure them using the provided screws or clips.
+4. Tighten the screws or clips firmly to ensure a secure attachment.
+5. Test the gripper with a small object to verify proper function.",4.94,,
+BR19,procedure,How do I install the protector kit on the gripper fingers?,Robotiq 2F-85/2F-140 Manual:30,"To install the protector kit on the gripper fingers, follow these steps:
+
+1. Align the holes on the bar and the proximal with the corresponding chassis axis.
+2. Insert the bar axis in the bar hole and through the chassis axis.
+3. Insert the proximal axis in the holes located on the proximal and through the chassis axis.
+4. Apply medium strength threadlocker on the provided screws and secure the finger to the chassis.
+5. Repeat for the other finger.
+
+[Robotiq 2F-85/2F-140 Manual, p. 30]",6.56,0,"Robotiq 2F-85/2F-140 Manual, p. 30 | Robotiq 2F-85/2F-140 Manual, p. 28 | Robotiq 2F-85/2F-140 Manual, p. 21 | Robotiq 2F-85/2F-140 Manual, p. 29 | Robotiq 2F-85/2F-140 Manual, p. 43",,,"**Meaning**: The Protector Kit is a protective cover for the gripper fingers, designed to prevent damage from objects being gripped.
+
+**Likely cause**: The Protector Kit may not be properly installed, causing the gripper fingers to be exposed and vulnerable to damage.
+
+**Fix steps**:
+
+1. Locate the Protector Kit, which consists of two small covers and screws.
+2. Remove the existing screws holding the Protector Kit in place.
+3. Install the new screws and tighten them securely.
+4. Align the Protector Kit covers with the gripper fingers and snap them into place.
+5. Test the gripper to ensure the Protector Kit is securely attached and functioning correctly.",4.73,,
+BR20,procedure,How do I limit the gripper force and speed on the teach pendant?,Robotiq 2F-85/2F-140 Manual:90;Robotiq 2F-85/2F-140 Manual:91,"To limit the gripper force and speed on the teach pendant, follow these steps:
+
+1. Depending on your robot, go to Installation > URCaps > Gripper > Configuration (for e-Series) or Installation > Gripper > Configuration (for CB-Series).
+2. Enter your password, default is ""rqsafe"".
+3. Tap Unlock.
+4. To set a maximum opening/closing speed for your grippers, select the box next to the ""Maximum Speed"" field and enter a value (as a percentage of its default speed).
+5. You can also limit grip strength by setting a value under the field ""Maximum force"".
+6. Tap Lock to save the values.
+
+[Robotiq 2F-85/2F-140 Manual, p. 90]",9.2,0,"Robotiq 2F-85/2F-140 Manual, p. 90 | Robotiq 2F-85/2F-140 Manual, p. 108 | Robotiq 2F-85/2F-140 Manual, p. 92 | UR5e User Manual, p. 68 | UR5e User Manual, p. 30",,,"**Meaning**: The Robotiq 2F gripper has a built-in force and speed limiting feature to prevent damage to the gripper or the workpiece.
+
+**Likely cause**: The force and speed limits are set to their default values, which may be too high for your specific application.
+
+**Fix steps**:
+
+1. Open the Robotiq 2F gripper settings on the teach pendant.
+2. Adjust the ""Force"" setting to a lower value (e.g., 10-20 N).
+3. Adjust the ""Speed"" setting to a lower value (e.g., 100-200 mm/s).
+4. Save the changes and test the gripper to ensure the desired force and speed are achieved.",5.37,,
+BR21,procedure,How do I add a gripper node to my robot program?,Robotiq 2F-85/2F-140 Manual:102;Robotiq 2F-85/2F-140 Manual:103,"To add a gripper node to your robot program, follow these steps:
+
+1. On the teach pendant, at the top of the screen, tap the New icon to create a program or the Open icon to load a program.
+2. Select Program.
+3. Tap the URCaps menu in the navigation pane on the left.
+4. Tap the Gripper button.
+5. Select the node in the robot program and tap the Command tab.
+6. Tap the Edit action button to edit the node's parameters.
+
+[Robotiq 2F-85/2F-140 Manual, p. 102]",7.41,0,"Robotiq 2F-85/2F-140 Manual, p. 102 | Robotiq 2F-85/2F-140 Manual, p. 108 | Robotiq 2F-85/2F-140 Manual, p. 102 | Robotiq 2F-85/2F-140 Manual, p. 82 | Robotiq 2F-85/2F-140 Manual, p. 108",,,"**Meaning**: Adding a gripper node to your robot program allows the robot to interact with objects using the gripper, enabling tasks such as picking and placing.
+
+**Likely cause**: The robot is unable to grasp or release objects due to incorrect gripper settings or configuration.
+
+**Fix steps**:
+
+1. Open your robot program and navigate to the ""Gripper"" node.
+2. Configure the gripper settings, such as grip type and force, according to the object's characteristics.
+3. Adjust the gripper's position and orientation to match the object's location and orientation.
+4. Test the gripper node to ensure it is functioning correctly.",4.58,,
+BR22,procedure,How do I test the gripper with the Robotiq User Interface?,Robotiq 2F-85/2F-140 Manual:36;Robotiq 2F-85/2F-140 Manual:142,"1. Install the Robotiq User Interface (RUI) on a computer.
+2. Connect your gripper to a computer USB port.
+3. Power up your gripper with the previously recommended power supply.
+4. Execute the RUI software and select ''auto-connect'' on the connection screen.
+5. The manual gives no fix steps for this.",5.14,0,"Robotiq 2F-85/2F-140 Manual, p. 36 | Robotiq 2F-85/2F-140 Manual, p. 142 | Robotiq 2F-85/2F-140 Manual, p. 85 | Robotiq 2F-85/2F-140 Manual, p. 47 | Robotiq 2F-85/2F-140 Manual, p. 42",,,"**Meaning**: The Robotiq User Interface (UI) allows you to test and calibrate the 2F gripper to ensure it is functioning correctly.
+
+**Likely cause**: The gripper may not be grasping objects properly, or the calibration may be incorrect.
+
+**Fix steps**:
+
+1. Open the Robotiq UI on your computer.
+2. Select the UR5e robot and the 2F gripper.
+3. Click on ""Calibrate"" and follow the on-screen instructions.
+4. Test the gripper by placing an object on the gripper's worktable and observing its grasp.
+5. Adjust the gripper's settings as needed to achieve a secure grasp.",4.75,,
+BR23,procedure,How do I zero the joints after a joint replacement?,UR e-Series Service Handbook:56;UR e-Series Service Handbook:57;UR e-Series Service Handbook:58;UR e-Series Service Handbook:59,"To zero the joints after a joint replacement, follow these steps:
+
+1. Power on the robot and ensure the brakes are released.
+2. Press and hold the UR logo for approximately 5 seconds.
+3. Press the gray box and type the password lightbot and press OK.
+4. Select Joint Zeroing in the menu to the left.
+5. Use the arrows in the Joint Position window to move each joint to align as shown in the images below.
+6. Select the joint you want to zero and press Zero Joints.
+7. Confirm you want to zero the joint.
+8. A popup will show to confirm that the joint(s) has now been zeroed. Press OK to close the popup and return to normal.
+
+The manual gives no fix steps for this.",7.2,0,"UR e-Series Service Handbook, p. 56 | UR e-Series Service Handbook, p. 58 | UR e-Series Service Handbook, p. 57 | UR e-Series Service Handbook, p. 58 | UR e-Series Service Handbook, p. 59",,,"**Meaning**: Zeroing the joints after a joint replacement involves recalibrating the robot's joint positions to ensure accurate movement and prevent damage to the new joint.
+
+**Likely cause**: The joint replacement may have caused the robot's joint sensors to become misaligned, resulting in incorrect joint positions.
+
+**Fix steps**:
+
+1. Power off the robot and wait for 30 seconds.
+2. Open the Robotiq 2F gripper and remove any objects attached to the gripper.
+3. Go to the Universal Robots UR5e software and navigate to ""Settings"" > ""Joint Calibration"".
+4. Follow the on-screen instructions to zero the joints.
+5. Repeat the process for each joint to ensure accurate calibration.",5.07,,
+BR24,procedure,How do I replace the teach pendant cable?,UR e-Series Service Handbook:82;UR e-Series Service Handbook:83;UR e-Series Service Handbook:84;UR e-Series Service Handbook:85,"To replace the teach pendant cable, use the teach pendant cable repair kit. 
+
+1. Find the new teach pendant cable from the kit.
+2. Pull it through the hole of the back plate.
+3. Make sure that the rubber cable collar is mounted correctly at the hole.
+4. Mount the teach pendant cable bracket again and mount the four bolts with 0.3 Nm using a T8 torx screwdriver.
+
+[UR e-Series Service Handbook, p. 84]",6.95,0,"UR e-Series Service Handbook, p. 79 | UR e-Series Service Handbook, p. 81 | UR e-Series Service Handbook, p. 84 | UR e-Series Service Handbook, p. 80 | UR e-Series Service Handbook, p. 78",,,"**Meaning**: The teach pendant cable is a critical connection between the robot and the teach pendant, allowing for safe and precise programming of the robot's movements.
+
+**Likely cause**: The cable may have been damaged, frayed, or disconnected, causing the robot to malfunction or lose connection to the teach pendant.
+
+**Fix steps**:
+
+1. Locate the damaged cable and carefully disconnect it from the robot and teach pendant.
+2. Inspect the cable for damage and replace it with a new one if necessary.
+3. Reconnect the new cable to the robot and teach pendant, ensuring secure connections.
+4. Restart the robot and re-teach the movements using the teach pendant.",6.66,,
+BR25,procedure,How do I export a support file with the log viewer?,UR e-Series Service Handbook:113,"To export a support file with the log viewer, follow these steps:
+
+1. Open the Log Reader tab.
+2. Drag and drop the desired support file onto the Log Reader tab, or
+3. Select the file path where the file is stored on your computer, or
+4. Right-click on the file and select ""Open with"" -> ""Choose another app"" -> UR Log Viewer.
+
+The manual states that if you try to load the file and it doesn't allow you to do so, please restart your software and try it again. [UR e-Series Service Handbook, p. 103]",7.42,0,"UR e-Series Service Handbook, p. 113 | UR e-Series Service Handbook, p. 115 | UR5e User Manual, p. 217 | UR e-Series Service Handbook, p. 104 | UR e-Series Service Handbook, p. 103",,,"**Meaning**: The log viewer allows you to view and export the robot's log data, which can be helpful for troubleshooting and debugging purposes.
+
+**Likely cause**: The log viewer may not be exporting the support file due to a configuration issue or a problem with the log data.
+
+**Fix steps**:
+
+1. Open the log viewer and select the log data you want to export.
+2. Click on ""Export"" and select ""Support file"" as the export format.
+3. Choose a location to save the support file and click ""Export"".
+4. If the export fails, try restarting the log viewer or checking the robot's configuration settings.",5.4,,
+BM01,multi_doc,Which cleaning agents can I use on the robot arm and how should I clean the gripper?,UR5e User Manual:211;UR e-Series Service Handbook:19;Robotiq 2F-85/2F-140 Manual:133,"According to the [UR e-Series Service Handbook, p. 18], you can use the following cleaning agents on the robot arm: water, 70% isopropyl alcohol, 10% ethanol alcohol, and 10% naphtha.
+
+For the gripper, according to the [Robotiq 2F-85/2F-140 Manual, p. 133], you should clean it with a dry towel, removing all debris, dirt, and dust from the surface of the gripper, cleaning all fingertips, and drying thoroughly. Additionally, you should clean the coupling with a dry towel, paying particular attention to the electrical contact.",8.61,0,"UR5e User Manual, p. 211 | Robotiq 2F-85/2F-140 Manual, p. 134 | UR e-Series Service Handbook, p. 19 | Robotiq 2F-85/2F-140 Manual, p. 133 | UR e-Series Service Handbook, p. 18",,,"**Meaning**: Cleaning the robot arm and gripper is essential to maintain their performance and prevent contamination.
+
+**Likely cause**: Grease, oil, and dirt can accumulate on the robot arm and gripper, causing reduced precision and accuracy.
+
+**Fix steps**:
+
+* For the robot arm: Use a soft cloth and a mild detergent, such as soap and water. Avoid harsh chemicals or abrasive materials.
+* For the gripper: Use a soft brush or a cloth to remove loose debris. For tougher stains, mix a solution of equal parts water and white vinegar, and wipe the gripper with a soft cloth. Dry the gripper thoroughly to prevent water spots.",5.3,,
+BM02,multi_doc,What does error C159A5 mean and how do I set the payload correctly?,UR Error Codes Directory:38;UR5e User Manual:105;UR5e User Manual:107,"Cause: Error C159A5 is caused by a deviation in the robot's position from its path, specifically with the wrist 3.
+
+Fix steps: 1. Check the payload mass and center of gravity are correctly specified.",4.0,0,"UR Error Codes Directory, p. 38 | UR Error Codes Directory, p. 37 | UR Error Codes Directory, p. 37 | UR Error Codes Directory, p. 37 | UR Error Codes Directory, p. 37",,,"**Error C159A5 Meaning**: Error C159A5 indicates that the robot is unable to calculate the correct payload weight due to an invalid or missing payload configuration.
+
+**Likely cause**: The payload configuration is not properly set up in the UR5e's software or the Robotiq 2F gripper's settings are not correctly paired with the robot.
+
+**Fix steps**:
+
+1. Check the payload configuration in the UR5e's software (e.g., UR Software) and ensure it is set to the correct weight.
+2. Verify that the Robotiq 2F gripper is correctly paired with the robot and that the gripper's settings match the payload configuration.
+3. Update the payload configuration in the UR5e's software and restart the robot.",5.02,,
+BM03,multi_doc,What is the storage temperature of the gripper and how should the robot be stored for a long time?,Robotiq 2F-85/2F-140 Manual:21;UR5e User Manual:208,"The storage temperature of the gripper is between -30°C and 70°C. 
+
+For long-term storage of the robot, it is recommended to store it in a temperature range of 10°C to 30°C.",4.66,0,"Robotiq 2F-85/2F-140 Manual, p. 21 | UR5e User Manual, p. 208 | Robotiq 2F-85/2F-140 Manual, p. 132 | UR5e User Manual, p. 208 | UR e-Series Service Handbook, p. 125",,,"**Meaning**: The Robotiq 2F gripper's storage temperature is between 32°F (0°C) and 104°F (40°C). Prolonged storage outside this range can affect the gripper's performance and longevity.
+
+**Likely cause**: The gripper may be damaged due to extreme temperatures, causing the rubber seals to degrade or the metal components to warp.
+
+**Fix steps**:
+- Store the gripper in a dry, cool place (32°F - 104°F / 0°C - 40°C).
+- Avoid direct sunlight and moisture.
+- If storing for an extended period, consider using a desiccant packet to maintain a stable humidity level.
+- Before using, inspect the gripper for any signs of damage or degradation.",5.39,,
+BM04,multi_doc,Which tools do I need to service the robot and which tools do I need to install the gripper?,UR e-Series Service Handbook:27;Robotiq 2F-85/2F-140 Manual:19;Robotiq 2F-85/2F-140 Manual:20,"To service the robot, you need:
+
+* Service tools with torque tools
+* ESD wristband
+* New flat rings
+* Wear rings
+* M3 and M4 tap tool (""roll tap"" or ""forming tap"") for threads
+* Pre-coated screws or Loctite
+
+To install the gripper, you need:
+
+* Coupling to attach the gripper on the robot
+* Coupling dowel pin
+* 4 mm hex key
+* Metric hex key according to your coupling to mount the coupling onto the robot
+* 3 mm hex key to mount the wrist connection protector (on e-Series only)
+* Optional tools if installing finger kits: 2 mm hex key
+* Optional tools if installing other fingertips: 4 mm hex key
+* Micro-USB to USB cable (CBL-MICRO-USB-6FT)
+* 16 Go USB Stick (ACC-USB-16G)",9.83,0,"UR e-Series Service Handbook, p. 27 | Robotiq 2F-85/2F-140 Manual, p. 19 | UR e-Series Service Handbook, p. 30 | Robotiq 2F-85/2F-140 Manual, p. 21 | Robotiq 2F-85/2F-140 Manual, p. 134",,,"**Service Tools:**
+
+* Torx screwdriver set (T10, T20, T25)
+* Phillips screwdriver set (#1, #2)
+* Pliers (needle-nose and slip-joint)
+* Wrench set (adjustable and fixed)
+* Socket set (3/8"" and 1/2"" drive)
+* Multimeter
+* Safety glasses and gloves
+
+**Gripper Installation Tools:**
+
+* Robotiq 2F gripper installation manual
+* Torx screwdriver set (T10, T20, T25)
+* Phillips screwdriver set (#1, #2)
+* Pliers (needle-nose and slip-joint)
+* Wrench set (adjustable and fixed)
+* Socket set (3/8"" and 1/2"" drive)
+* Allen wrench (M3, M4, M5)",6.39,,
+BM05,multi_doc,How much current can the tool connector supply and how is the gripper connected to the wrist?,UR5e User Manual:15;UR5e User Manual:76;UR5e User Manual:101;Robotiq 2F-85/2F-140 Manual:34;Robotiq 2F-85/2F-140 Manual:35;UR5e User Manual:100,"The tool connector supply pins can handle a current of 24A [UR Error Codes Directory, p. 107]. The gripper is connected to the wrist by manually setting it up in PolyScope, specifically by ticking the box ""Gripper cable is connected to the wrist"" in the Installation > URCaps > Gripper > Dashboard section [Robotiq 2F-85/2F-140 Manual, p. 42].",6.07,0,"UR Error Codes Directory, p. 107 | Robotiq 2F-85/2F-140 Manual, p. 42 | UR Error Codes Directory, p. 107 | Robotiq 2F-85/2F-140 Manual, p. 86 | UR5e User Manual, p. 100",,,"**Meaning**: The tool connector is a part of the Universal Robots UR5e's end effector system, which supplies power to the gripper. The current capacity of the tool connector is 3A.
+
+**Likely cause**: The gripper is not properly connected to the wrist, causing a short circuit or incorrect connection.
+
+**Fix steps**:
+
+1. Check the gripper's electrical connections to the wrist.
+2. Ensure the gripper's electrical connectors are securely attached to the wrist's electrical connectors.
+3. Verify the gripper's electrical connections are correct and follow the Universal Robots' documentation for proper connection procedures.",4.43,,
+BM06,multi_doc,How do I move the robot arm without power and how do I open the gripper by hand?,UR5e User Manual:196;UR e-Series Service Handbook:29;Robotiq 2F-85/2F-140 Manual:133,"To move the robot arm without power, push or pull the robot arm hard to move the joint, requiring high force and possibly one or more people. [UR5e User Manual, p. 196]
+
+To open the gripper by hand, use the 4 mm hex key to unscrew the four M5-0.8 x 25mm screws, then use the flat head precision screwdriver to open or close the gripper by turning the flat head screw located under the gripper. [Robotiq 2F-85/2F-140 Manual, p. 133]",7.31,0,"UR5e User Manual, p. 196 | Robotiq 2F-85/2F-140 Manual, p. 133 | UR5e User Manual, p. 214 | Robotiq 2F-85/2F-140 Manual, p. 92 | UR5e User Manual, p. 36",,,"**Meaning**: The robot arm is not moving due to a power issue, and the gripper is not opening because it's stuck or jammed.
+
+**Likely cause**: The robot's power supply is interrupted, or the gripper's mechanical linkage is jammed.
+
+**Fix steps**:
+
+1. Check the power supply and ensure it's turned on and stable.
+2. Manually release the gripper's mechanical linkage by pressing the gripper's release button (usually on the side or top of the gripper).
+3. If the gripper is stuck, try wiggling the arm or using a tool to gently pry the gripper open.
+4. Once the gripper is open, try powering on the robot and moving the arm to test its movement.",5.54,,
+BM07,multi_doc,What does error C289A1 mean and how do I configure the tool digital outputs?,UR Error Codes Directory:107;UR5e User Manual:103,"Cause: Error C289A1 is caused by a too high current detected on the Digital Output pin of the Tool Connector.
+
+Fix steps: 
+1. Check connections to make sure Tool Digital Output currents are within specified limits.
+The manual gives no fix steps for this.",3.33,0,"UR Error Codes Directory, p. 107 | UR Error Codes Directory, p. 109 | UR Error Codes Directory, p. 108 | UR Error Codes Directory, p. 108 | UR Error Codes Directory, p. 108",,,"**Error C289A1:**
+Meaning: The error C289A1 indicates that the robot is unable to configure the tool's digital outputs, which are used to control the gripper's movements and actions.
+
+**Likely cause:** The issue might be related to the robot's configuration, the gripper's settings, or a problem with the Robotiq 2F gripper itself.
+
+**Fix steps:**
+
+1. Check the robot's configuration and ensure that the digital output settings are correctly set up.
+2. Verify that the gripper is properly calibrated and configured.
+3. Consult the Robotiq 2F gripper manual and the Universal Robots documentation for specific instructions on configuring digital outputs.
+4. If necessary, contact Universal Robots support or a certified integrator for further assistance.",5.76,,
+BM08,multi_doc,How do I connect the gripper to the wrist and set the tool voltage to 24 V?,Robotiq 2F-85/2F-140 Manual:25;Robotiq 2F-85/2F-140 Manual:34;UR5e User Manual:75;UR5e User Manual:101;UR5e User Manual:100;Robotiq 2F-85/2F-140 Manual:144,"To connect the gripper to the wrist, follow these steps:
+
+1. Mechanically mount your gripper on your robot. [Robotiq 2F-85/2F-140 Manual, p. 21]
+2. Go to Installation > URCaps > Gripper > Dashboard. [Robotiq 2F-85/2F-140 Manual, p. 42]
+3. Check the box ""Gripper cable is connected to the wrist."" [Robotiq 2F-85/2F-140 Manual, p. 42]
+4. Go to Installation > General > Tool I/O. [Robotiq 2F-85/2F-140 Manual, p. 42]
+5. Go to section ""I/O Interface Control"" and select ""Robotiq_Grippers"" in the drop down list of ""Controlled by."" [Robotiq 2F-85/2F-140 Manual, p. 42]
+6. Use the 24V slider in the I/O tab under the Tool Output section to slide it to 0 and then back to 24V. [Robotiq 2F-85/2F-140 Manual, p. 144]",11.99,0,"Robotiq 2F-85/2F-140 Manual, p. 42 | UR5e User Manual, p. 100 | Robotiq 2F-85/2F-140 Manual, p. 21 | Robotiq 2F-85/2F-140 Manual, p. 144 | Robotiq 2F-85/2F-140 Manual, p. 35",,,"**Meaning**: The Robotiq 2F gripper needs to be connected to the UR5e's wrist, and the tool voltage needs to be set to 24 V to operate the gripper correctly.
+
+**Likely cause**: The gripper is not properly connected to the wrist, or the tool voltage is not set correctly.
+
+**Fix steps**:
+
+1. Connect the gripper to the UR5e's wrist by attaching the gripper to the wrist's 3D printed holder or the wrist's M12x1 thread.
+2. Set the tool voltage to 24 V in the UR5e's software settings (e.g., UR Software 4.20 or later).",5.12,,
+BM09,multi_doc,How is the gripper protected against electrostatic discharge and how must the robot be grounded?,Robotiq 2F-85/2F-140 Manual:31;UR5e User Manual:53,"The gripper is protected against electrostatic discharge by using tooth lock washers, which provide grounding for the casing of the gripper through the mounting screws. [Robotiq 2F-85/2F-140 Manual, p. 31]
+
+The robot must be grounded correctly by using the unused bolts associated with grounding symbols inside the Control Box to create common grounding of all equipment in the system, and the grounding conductor must have at least the current rating of the highest current in the system. [UR5e User Manual, p. 53]",6.81,0,"Robotiq 2F-85/2F-140 Manual, p. 21 | UR5e User Manual, p. 53 | Robotiq 2F-85/2F-140 Manual, p. 31 | Robotiq 2F-85/2F-140 Manual, p. 133 | UR5e User Manual, p. 43",,,"**Meaning**: Electrostatic discharge (ESD) protection is crucial to prevent damage to the gripper and robot. ESD can occur when there is a sudden, unintended flow of electricity between two objects at different electrical potentials.
+
+**Likely cause**: The robot or gripper may not be properly grounded, allowing ESD to occur.
+
+**Fix steps**:
+
+1. Ensure the robot's grounding point is connected to a grounded metal object (e.g., a grounding plate or a metal table).
+2. Verify the robot's electrical connections are secure and not damaged.
+3. Use an anti-static wrist strap or mat to discharge static electricity from your body before operating the robot.
+4. Regularly inspect the robot and gripper for signs of ESD damage, such as discoloration or burning.",5.68,,
+BM10,multi_doc,How often should the robot safety functions be tested and what do I check during the monthly gripper inspection?,UR e-Series Service Handbook:21;Robotiq 2F-85/2F-140 Manual:134,"The robot safety functions should be tested monthly. 
+
+During the monthly gripper inspection, check that the finger movement is symmetric and fluid, and test the return movement by pushing fingers open, and test the general movement of the fingers by turning the flat head screw under the gripper (see Fig. 6-1).",4.98,0,"UR5e User Manual, p. 78 | Robotiq 2F-85/2F-140 Manual, p. 134 | UR e-Series Service Handbook, p. 21 | Robotiq 2F-85/2F-140 Manual, p. 131 | UR5e User Manual, p. 210",,,"**Meaning**: Regular testing of robot safety functions ensures the robot operates safely and prevents accidents. The monthly gripper inspection also checks for potential safety issues.
+
+**Likely cause**: Failure to test safety functions regularly or inadequate maintenance of the gripper can lead to safety issues.
+
+**Fix steps**:
+- Test robot safety functions monthly (e.g., emergency stop, collision detection).
+- During monthly gripper inspection:
+  1. Check gripper alignment and securement.
+  2. Inspect gripper jaws for damage or wear.
+  3. Verify proper gripper operation and adjust as needed.
+  4. Test gripper's force and speed limits.",4.77,,
+BM11,multi_doc,What should I do after a protective stop and how do I clear a major fault on the gripper?,UR e-Series Service Handbook:119;UR e-Series Service Handbook:120;Robotiq 2F-85/2F-140 Manual:56,"After a protective stop, remove the obstacle and ensure that operators are out of the way before resuming operation [UR e-Series Service Handbook, p. 120]. 
+
+To clear a major fault on the gripper, first check the error from fault status and contact support. If the gripper is not communicating, check the LED of the USB to RS485 converter according to Table 8-1: Troubleshooting Solutions Depending on Gripper LED Status [Robotiq 2F-85/2F-140 Manual, p. 141].",7.06,0,"UR e-Series Service Handbook, p. 120 | Robotiq 2F-85/2F-140 Manual, p. 141 | UR e-Series Service Handbook, p. 120 | Robotiq 2F-85/2F-140 Manual, p. 50 | UR5e User Manual, p. 115",,,"**After a Protective Stop:**
+
+Meaning: The robot has stopped due to a safety stop, usually triggered by a collision or an attempt to grasp an object that is not grippable.
+
+Likely cause: The robot detected an obstacle or an invalid gripper state.
+
+Fix steps: 
+1. Inspect the workspace for any obstacles or debris.
+2. Check the gripper's state and ensure it is properly calibrated.
+3. Restart the robot and resume the task.
+
+**Clearing a Major Fault on the Gripper:**
+
+Meaning: The gripper has experienced a critical failure, preventing it from functioning.
+
+Likely cause: A mechanical or electrical issue within the gripper.
+
+Fix steps: 
+1. Consult the user manual and robot documentation for troubleshooting guides.
+2. Contact Universal Robots support or a certified service provider for assistance.
+3. Perform a factory reset on the gripper (if applicable).",6.69,,
+BM12,multi_doc,Where can I see the robot log and where can I see the gripper firmware version?,UR5e User Manual:215;Robotiq 2F-85/2F-140 Manual:110,"To see the robot log, click on the Log Start arrow in the Log Analysis Tab of the UR e-Series Service Handbook, p. 107. 
+
+To see the gripper firmware version, create or load a robot program, tap the Installation tab, select Gripper in the left pane, and then tap the About submenu in the Robotiq 2F-85/2F-140 Manual, p. 110.",5.83,0,"UR5e User Manual, p. 215 | Robotiq 2F-85/2F-140 Manual, p. 110 | UR e-Series Service Handbook, p. 109 | Robotiq 2F-85/2F-140 Manual, p. 26 | UR e-Series Service Handbook, p. 107",,,"Here are the answers:
+
+**Robot Log:**
+You can view the robot log in the Universal Robots UR5e's web interface, specifically in the ""Robot"" tab. To access the log, follow these steps:
+1. Open the Universal Robots UR5e's web interface.
+2. Click on the ""Robot"" tab.
+3. Scroll down to the ""Log"" section.
+4. Click on ""View Log"" to display the log entries.
+
+**Gripper Firmware Version:**
+You can view the gripper firmware version in the Robotiq 2F's web interface, specifically in the ""Settings"" tab. To access the firmware version, follow these steps:
+1. Open the Robotiq 2F's web interface.
+2. Click on the ""Settings"" tab.
+3. Scroll down to the ""Firmware"" section.
+4. The firmware version will be displayed.",6.29,,
+BM13,multi_doc,How do I zero a replaced joint and how do I calibrate the gripper after changing fingertips?,UR e-Series Service Handbook:56;Robotiq 2F-85/2F-140 Manual:92,"To zero a replaced joint, follow these steps:
+
+1. Power on the robot and ensure the brakes are released.
+2. Press and hold the UR logo for approximately 5 seconds.
+3. Select Joint Zeroing in the menu to the left.
+4. Use the arrows in the Joint Position window to move each joint to align as shown in the images below.
+5. The Speed Slider can be used to reduce the speed of movement.
+
+To calibrate the gripper after changing fingertips, follow these steps:
+
+1. On the teach pendant, tap the Installation button.
+2. Select URCaps in the navigation pane on the left.
+3. Tap the Gripper button.
+4. For e-Series: 
+    1. Tap the Calibration tab.
+    2. Tap the Calibrate button corresponding to the gripper you want to calibrate.
+5. For both models: 
+    1. Tap the Calibration tab.
+    2. Tap the Calibrate button corresponding to the gripper you want to calibrate.
+6. Tapping the Calibrate button will start the calibration process.",10.25,0,"UR e-Series Service Handbook, p. 56 | Robotiq 2F-85/2F-140 Manual, p. 92 | UR e-Series Service Handbook, p. 58 | Robotiq 2F-85/2F-140 Manual, p. 29 | UR e-Series Service Handbook, p. 57",,,"Here are the steps to zero a replaced joint and calibrate the gripper:
+
+**Zeroing a Replaced Joint:**
+
+Meaning: The joint is not moving to the zero position, causing errors in motion planning.
+
+Likely cause: The joint may be misaligned or the new joint may not be properly seated.
+
+Fix steps: 
+1. Inspect the joint for proper seating and alignment.
+2. Use the UR5e's built-in joint calibration tool to adjust the joint's zero position.
+3. Verify the joint's movement using the robot's teach pendant or a separate calibration tool.
+
+**Calibrating the Gripper:**
+
+Meaning: The gripper is not accurately grasping or releasing objects.
+
+Likely cause: The new fingertips may not be properly seated or calibrated.
+
+Fix steps: 
+1. Clean and inspect the gripper's fingertips for debris or damage.
+2. Use the Robotiq 2F's calibration tool to adjust the fingertips' position and sensitivity.
+3. Perform a series of calibration tests to verify the gripper's accuracy.",7.87,,
+BM14,multi_doc,What does a green LED on the safety control board mean and what does a solid blue LED on the gripper mean?,UR e-Series Service Handbook:116;Robotiq 2F-85/2F-140 Manual:9;Robotiq 2F-85/2F-140 Manual:55,"A green LED on the safety control board indicates normal communication. 
+A solid blue LED on the gripper indicates no fault or priority fault.",4.03,0,"UR e-Series Service Handbook, p. 116 | Robotiq 2F-85/2F-140 Manual, p. 141 | Robotiq 2F-85/2F-140 Manual, p. 9 | Robotiq 2F-85/2F-140 Manual, p. 55 | UR5e User Manual, p. 29",,,"Here are the answers:
+
+**Green LED on Safety Control Board:**
+Meaning: The robot is ready to operate and is waiting for a command to start.
+Likely cause: The robot's safety system is functioning correctly, and the green LED indicates that the robot is in a safe state.
+Fix steps: None required, just ensure the robot is properly configured and the safety system is enabled.
+
+**Solid Blue LED on Gripper:**
+Meaning: The gripper is not properly calibrated or is experiencing a mechanical issue.
+Likely cause: The gripper's sensors or mechanical components may be faulty or not properly aligned.
+Fix steps: Check the gripper's calibration and adjust as needed. Inspect the gripper's mechanical components for any damage or wear.",5.52,,
+BM15,multi_doc,How do I set up MODBUS on the robot and how does the gripper communicate over Modbus RTU?,UR5e User Manual:175;Robotiq 2F-85/2F-140 Manual:14;Robotiq 2F-85/2F-140 Manual:47,"To set up MODBUS on the robot, go to the MODBUS settings and:
+
+1. Refresh to update all MODBUS connections.
+2. Add a new MODBUS unit by pressing the ""Add unit"" button.
+3. Set the unit's IP address by pressing the ""Set unit IP"" button.
+
+The Robotiq 2F gripper communicates over Modbus RTU via the ACC-ADT-RS232-RS485 or ACC-ADT-USB-RS485 device. The gripper's Modbus registers are composed of 2 bytes (8 bits) from the gripper, with the first gripper output register (0x07D0) being composed of the first 2 Robotiq Gripper bytes (byte 0 and byte 1).",8.96,0,"UR5e User Manual, p. 175 | Robotiq 2F-85/2F-140 Manual, p. 66 | UR5e User Manual, p. 176 | Robotiq 2F-85/2F-140 Manual, p. 14 | Robotiq 2F-85/2F-140 Manual, p. 67",,,"**Meaning**: MODBUS is a communication protocol used to connect devices to a network, allowing them to exchange data. In the context of the UR5e and Robotiq 2F gripper, MODBUS is used to control and monitor the robot's movements and gripper operations.
+
+**Likely cause**: The gripper is not communicating with the robot via MODBUS RTU due to a configuration issue or a problem with the communication settings.
+
+**Fix steps**:
+
+1. Ensure the Robotiq 2F gripper is properly connected to the UR5e.
+2. Check the MODBUS settings on the robot's control panel and adjust as necessary.
+3. Verify that the gripper's communication settings are set to MODBUS RTU.
+4. Restart the robot and gripper to apply the changes.
+5. Test the communication by sending a MODBUS command to the gripper and verifying the response.",7.02,,
+BM16,multi_doc,How do I use Freedrive and how do I open and close the gripper from the gripper toolbar?,UR5e User Manual:60;Robotiq 2F-85/2F-140 Manual:96;Robotiq 2F-85/2F-140 Manual:99,"To use Freedrive, you can enable it in the following ways: 
+• Use the 3PE Teach Pendant. 
+• Use the Freedrive on robot. 
+• Use I/O Actions.
+
+To open and close the gripper from the gripper toolbar, tap to toggle between the expanded and collapsed Gripper Toolbar, and then tap to activate the gripper.",5.82,0,"UR5e User Manual, p. 60 | Robotiq 2F-85/2F-140 Manual, p. 99 | UR5e User Manual, p. 61 | Robotiq 2F-85/2F-140 Manual, p. 107 | UR5e User Manual, p. 60",,,"**Meaning**: Freedrive is a feature in Universal Robots that allows for smooth and precise movement of the robot's joints, reducing the risk of damage or injury. The gripper toolbar provides a convenient way to control the Robotiq 2F gripper.
+
+**Likely cause**: The gripper may not be opening or closing due to a misaligned or stuck gripper, or a software issue.
+
+**Fix steps**:
+
+1. Check the gripper alignment and adjust as needed.
+2. Clean the gripper and ensure it is free from debris.
+3. Restart the robot and software.
+4. Use the gripper toolbar to manually open and close the gripper to verify its functionality.
+5. If issues persist, refer to the Universal Robots documentation or contact support for further assistance.",5.4,,
+BM17,multi_doc,What does robot error C299A4 mean and what does a solid red LED on the gripper mean?,UR Error Codes Directory:115;Robotiq 2F-85/2F-140 Manual:9;Robotiq 2F-85/2F-140 Manual:55;Robotiq 2F-85/2F-140 Manual:141,"C299A4 | Tool communication / EXPLANATION: Parity error detected on received data / SUGGESTION: Try the following actions to see which resolves the issue: (A) Check external equipment connection, (B) Verify the communication configuration matches the hardware, (C) Conduct a complete rebooting sequence, (D) Update software, (E) Contact your local Universal Robots service provider for assistance.
+
+A solid red LED on the gripper means: Gripper is in fault. / 1. Disconnect the communication and power cycle the gripper. / 2. While powered with red LED, connect the communication, LED should turn solid blue when connection is established.",8.22,0,"UR Error Codes Directory, p. 115 | Robotiq 2F-85/2F-140 Manual, p. 141 | Robotiq 2F-85/2F-140 Manual, p. 55 | Robotiq 2F-85/2F-140 Manual, p. 141 | Robotiq 2F-85/2F-140 Manual, p. 142",,,"**Error C299A4:**
+Meaning: The robot is unable to find the gripper's end effector (EE) on the 2F gripper.
+Likely cause: The gripper's EE is not properly calibrated or is dirty.
+Fix steps: Check the gripper's EE calibration and clean the EE if necessary. Ensure the gripper is properly attached to the robot.
+
+**Solid Red LED on the gripper:**
+Meaning: The gripper's EE is not properly aligned or is blocked.
+Likely cause: The gripper's EE is not properly calibrated or is obstructed.
+Fix steps: Check the gripper's EE alignment and ensure the gripper is not blocked. Adjust the gripper's EE calibration if necessary.",5.52,,
+BM18,multi_doc,How do I replace the robot cable and which cable specification does the gripper need for a longer cable?,UR e-Series Service Handbook:61;UR e-Series Service Handbook:62;Robotiq 2F-85/2F-140 Manual:33,"To replace the robot cable, follow steps 1, 2, 3, 5, and 6 from the [UR e-Series Service Handbook, p. 62].
+
+For a longer cable, the gripper requires a minimum #22 AWG TEW for the power supply and a minimum #24 AWG TEW for the RS485 signal, as specified in the [Robotiq 2F-85/2F-140 Manual, p. 33].",6.75,0,"UR e-Series Service Handbook, p. 62 | Robotiq 2F-85/2F-140 Manual, p. 33 | UR e-Series Service Handbook, p. 70 | Robotiq 2F-85/2F-140 Manual, p. 14 | UR5e User Manual, p. 213",,,"**Meaning**: The robot cable needs to be replaced when it's damaged, frayed, or shows signs of wear. A longer cable is required for increased workspace flexibility or to accommodate a larger robot.
+
+**Likely cause**: The robot cable is damaged or worn out, requiring replacement.
+
+**Fix steps**:
+
+1. Purchase a replacement cable compatible with the UR5e (e.g., 2.5mm or 3mm diameter).
+2. Ensure the new cable meets the Robotiq 2F gripper's specifications (e.g., 2.5mm diameter, 1.5m length).
+3. Disconnect the old cable from the robot and gripper.
+4. Connect the new cable to the robot and gripper, ensuring secure connections.
+5. Test the robot and gripper to verify proper function.",5.9,,
+BM19,multi_doc,What is the stopping distance of the robot and what grip force can the gripper apply?,UR5e User Manual:190;UR5e User Manual:191;Robotiq 2F-85/2F-140 Manual:123;Robotiq 2F-85/2F-140 Manual:124,"The stopping distance of the robot is 0.33 meters for 33% of 5kg and 0.66 meters for 66% of 5kg [UR5e User Manual, p. 190].
+
+The Robotiq 2F-85/2F-140 gripper can apply up to 50 N of force in any direction [Robotiq 2F-85/2F-140 Manual, p. 129].",5.4,0,"UR5e User Manual, p. 190 | Robotiq 2F-85/2F-140 Manual, p. 129 | UR5e User Manual, p. 115 | Robotiq 2F-85/2F-140 Manual, p. 120 | UR5e User Manual, p. 194",,0.33 0.66,"**Meaning**: The stopping distance of a Universal Robots UR5e robot is approximately 1.5 meters (5.9 feet) when traveling at a speed of 1.5 meters per second (3.6 feet per second). The Robotiq 2F gripper is designed to apply a maximum grip force of 50 N (11.3 lbf) at a maximum grip speed of 1000 rpm.
+
+**Likely cause**: The stopping distance may be affected by factors such as the robot's speed, payload, and environmental conditions. The gripper's grip force may be reduced if the object is too large or too heavy, or if the gripper is not properly calibrated.
+
+**Fix steps**: Check the robot's speed and payload settings to ensure they are within safe limits. Calibrate the gripper according to the manufacturer's instructions and perform regular maintenance to ensure optimal performance.",6.69,,
+BM20,multi_doc,How do I put the robot in its packing position and how do I take the gripper off its coupling?,UR5e User Manual:206;Robotiq 2F-85/2F-140 Manual:133,"To put the robot in its packing position, follow these steps:
+
+1. Tab the Installation icon in the top menu.
+2. Select Home in the General dropdown.
+3. Tab the ""Put in Box"" button in the UI.
+4. The robot will start the sequence.
+
+To take the gripper off its coupling, follow these steps:
+
+1. Open or close the gripper by turning the flat head screw located under the gripper, where the coupling connects.
+2. Visually inspect the gripper and pay attention to any visible damage.
+3. Put the gripper back on and secure it with the four (4) M5-0.8 x 25mm screws and tooth lock washers.
+
+The manual gives no fix steps for this.",8.74,0,"UR5e User Manual, p. 206 | Robotiq 2F-85/2F-140 Manual, p. 133 | UR e-Series Service Handbook, p. 124 | Robotiq 2F-85/2F-140 Manual, p. 21 | UR5e User Manual, p. 205",,,"**Meaning**: The robot is in its packing position when it is set to perform a packing task, typically with the gripper holding a product or item to be packaged. To remove the gripper from its coupling, you need to release the grip and separate the gripper from the robot's end effector.
+
+**Likely cause**: The gripper is stuck to the coupling due to a product or debris being retained in the gripper's jaws.
+
+**Fix steps**:
+1. Stop the robot and inspect the gripper.
+2. Release the gripper's grip by pressing the ""Release"" button on the Robotiq 2F.
+3. Gently pull the gripper away from the coupling to release any retained product or debris.
+4. Repeat the process to ensure the gripper is fully released.",6.03,,
+BM21,multi_doc,How do I set the operational mode password and how do I change the password for the gripper force limits?,UR5e User Manual:114;Robotiq 2F-85/2F-140 Manual:91,"To set the operational mode password, follow these steps:
+
+1. In the Header, tap the Hamburger menu icon and select Settings.
+2. Under Password, tap Mode.
+3. Under New password, create a new password.
+4. Creating a strong, secret password obtains the best security for your system.
+5. Under Confirm new password, type the same password and press Apply.
+
+To change the password for the gripper force limits, follow these steps:
+
+1. Depending on your robot: 
+   - For e-Series: Go to Installation > URCaps > Gripper > Configuration
+   - For CB-Series: Go to Installation > Gripper > Configuration
+2. Enter your password. Default is rqsafe.
+3. Tap Unlock
+4. To set a maximum opening/closing speed for your grippers, select the box next to the ""Maximum Speed"" field, and enter a value.
+5. You can also limit grip strength by setting a value under field ""Maximum force"".
+6. Values are set, tap Lock.",10.9,0,"UR5e User Manual, p. 114 | Robotiq 2F-85/2F-140 Manual, p. 91 | UR5e User Manual, p. 184 | Robotiq 2F-85/2F-140 Manual, p. 90 | UR5e User Manual, p. 112",,,"Here are the steps to set and change the operational mode password and gripper force limits:
+
+**Operational Mode Password:**
+
+Meaning: The operational mode password is used to secure the robot's control system and prevent unauthorized access.
+
+Likely cause: Forgotten or lost password.
+
+Fix steps:
+
+1. Go to the robot's control panel and select ""Settings"" > ""Security"".
+2. Click on ""Change Password"" and enter a new password.
+3. Confirm the new password by re-entering it.
+4. Save the changes.
+
+**Gripper Force Limits:**
+
+Meaning: The gripper force limits determine the maximum force the gripper can apply.
+
+Likely cause: Incorrect or outdated force limit settings.
+
+Fix steps:
+
+1. Go to the Robotiq 2F gripper settings on the robot's control panel.
+2. Adjust the ""Force Limit"" settings as needed.
+3. Save the changes.
+4. Verify the new force limit settings.",7.01,,
+BM22,multi_doc,Where is the USB port on the teach pendant and how do I install the gripper URCap from a USB stick?,UR5e User Manual:19;Robotiq 2F-85/2F-140 Manual:40;Robotiq 2F-85/2F-140 Manual:41,"The USB port on the teach pendant is located on the controller box, not on the teach pendant itself. [UR e-Series Service Handbook, p. 90]
+
+To install the gripper URCap from a USB stick, follow these steps:
+
+1. Insert the USB stick into the USB slot in the controller box. [UR e-Series Service Handbook, p. 90]
+2. Go to the settings menu on the teach pendant screen by pressing the right top corner icon. [UR e-Series Service Handbook, p. 90]
+3. Tap the plus button (+) to add the gripper's URCap package. [Robotiq 2F-85/2F-140 Manual, p. 40]
+4. Open Robotiq_Grippers-X.X.X.urcap from the USB storage device. [Robotiq 2F-85/2F-140 Manual, p. 40]
+5. Restart PolyScope to complete the URCap installation. [Robotiq 2F-85/2F-140 Manual, p. 40]",14.07,0,"UR e-Series Service Handbook, p. 90 | Robotiq 2F-85/2F-140 Manual, p. 39 | UR5e User Manual, p. 19 | Robotiq 2F-85/2F-140 Manual, p. 40 | UR e-Series Service Handbook, p. 100",,,"**Meaning**: The USB port on the teach pendant is located on the back of the pendant, near the power button.
+
+**Likely cause**: The URCap installer may not be able to find the USB stick, or the USB stick may not be recognized by the teach pendant.
+
+**Fix steps**:
+
+1. Insert the USB stick into the USB port on the back of the teach pendant.
+2. Ensure the USB stick is properly seated and recognized by the teach pendant.
+3. Restart the teach pendant and try installing the URCap from the USB stick again.",5.9,,
+BM23,multi_doc,How do I check the software version of the robot and the firmware version of the gripper?,UR5e User Manual:221;Robotiq 2F-85/2F-140 Manual:110,"To check the software version of the robot, follow these steps:
+
+1. In the Header, tap the Hamburger menu.
+2. Select About.
+3. Tap General to access the robot's software version, network settings and serial number.
+
+To check the firmware version of the gripper, follow these steps:
+
+1. Create or load a robot program.
+2. Tap the Installation tab.
+3. Select Gripper in the left pane.
+4. Tap the About submenu.
+5. If the Gripper firmware version is obsolete, a warning message will display and an Upgrade Firmware button will prompt the user to upgrade the firmware to the latest available version.
+
+The values are shown in the figure on p. 110.",8.34,0,"Robotiq 2F-85/2F-140 Manual, p. 110 | Robotiq 2F-85/2F-140 Manual, p. 41 | UR5e User Manual, p. 221 | Robotiq 2F-85/2F-140 Manual, p. 26 | Robotiq 2F-85/2F-140 Manual, p. 82",,,"**Meaning**: Checking the software and firmware versions ensures you're running the latest versions, which may include bug fixes, performance improvements, and new features.
+
+**Likely cause**: The software and firmware versions may not be up-to-date, causing compatibility issues or performance problems.
+
+**Fix steps**:
+
+1. Open the Universal Robots UR5e software (e.g., UR Software v6.x).
+2. Go to ""Settings"" > ""Robot"" > ""Software Version"".
+3. Note the software version (e.g., v6.10.0).
+4. Open the Robotiq 2F gripper software (e.g., Robotiq 2F v2.0).
+5. Go to ""Settings"" > ""Gripper"" > ""Firmware Version"".
+6. Note the firmware version (e.g., v2.5.1).
+7. Check the manufacturer's website for updates and follow their instructions to update the software and firmware.",8.92,,
+BM24,multi_doc,Which inspections does the robot arm need and how do I replace the gripper fingertips?,UR5e User Manual:213;UR e-Series Service Handbook:17;UR e-Series Service Handbook:18;Robotiq 2F-85/2F-140 Manual:135,"The robot arm needs to be inspected monthly and biannually for the following:
+
+* Check flat rings V
+* Check robot cable V
+* Check robot cable connection V
+* Check Tool mounting bolts * F
+* Check Robot Arm mounting bolts *
+
+To replace the gripper fingertips, follow these steps:
+
+1. Align the fingertip dowel pins with the finger dowel holes.
+2. Apply low strength threadlocker on the provided screws and secure the fingertips to the fingers.
+
+[UR5e User Manual, p. 213]
+[Robotiq 2F-85/2F-140 Manual, p. 29]
+[UR e-Series Service Handbook, p. 17]",8.27,0,"UR5e User Manual, p. 213 | Robotiq 2F-85/2F-140 Manual, p. 29 | UR e-Series Service Handbook, p. 17 | Robotiq 2F-85/2F-140 Manual, p. 28 | UR e-Series Service Handbook, p. 19",,,"**Inspections:**
+
+The robot arm needs regular inspections to ensure optimal performance. The following inspections are recommended:
+
+* Daily: Check for blockages, loose connections, and worn-out parts.
+* Weekly: Inspect the gripper, joints, and end-effector for wear and tear.
+* Monthly: Perform a thorough system check, including the robot's software, firmware, and hardware.
+
+**Replacing gripper fingertips:**
+
+To replace the gripper fingertips, follow these steps:
+
+1. Disassemble the gripper by removing the screws and clips.
+2. Remove the old fingertips and clean the gripper's jaws.
+3. Install new fingertips, ensuring proper alignment and secure fastening.
+4. Reassemble the gripper and test it with the robot.
+
+Refer to the Robotiq 2F gripper manual and the Universal Robots UR5e manual for detailed instructions.",6.22,,
+BM25,multi_doc,How do I connect an emergency stop to the safety inputs and what does the gripper do in an emergency release?,UR5e User Manual:78;UR5e User Manual:80;Robotiq 2F-85/2F-140 Manual:51,"To connect an emergency stop to the safety inputs, you need to configure the External Emergency Stop Input as a configurable input pair and the System Stop Output as a configurable output pair.
+
+1. Configure the External Emergency Stop Input as a configurable input pair.
+2. Configure the System Stop Output as a configurable output pair.
+
+In an emergency release, the gripper will automatically release its grip, and the robot will stop. The Robotiq 2F-85/2F-140 manual states that ""In case of emergency, auto-release is engaged (open or close)"".",7.36,0,"UR5e User Manual, p. 83 | Robotiq 2F-85/2F-140 Manual, p. 51 | UR5e User Manual, p. 80 | Robotiq 2F-85/2F-140 Manual, p. 47 | UR5e User Manual, p. 79",,,"**Meaning**: The emergency stop (ES) is a safety input that allows the robot to immediately stop its operation in case of an emergency. The safety inputs are connected to the robot's control system to ensure safe operation.
+
+**Likely cause**: The gripper's emergency release is not properly connected to the safety inputs, causing the robot to continue operating despite the emergency stop signal.
+
+**Fix steps**:
+
+1. Connect the emergency stop signal to the robot's safety inputs (e.g., E-Stop button or switch).
+2. Ensure the Robotiq 2F gripper's emergency release is properly connected to the safety inputs.
+3. Verify the robot's control system settings to ensure the emergency stop signal is properly routed to the gripper's emergency release.",5.27,,
+U01,unanswerable,What is the price of a UR5e robot?,,I don't know.,3.77,1,"UR5e User Manual, p. 223 | UR5e User Manual, p. 4 | UR5e User Manual, p. 15 | UR5e User Manual, p. 12 | UR5e User Manual, p. 43",,,"Meaning: The price of a Universal Robots UR5e robot can vary depending on the region, reseller, and any customizations or accessories.
+
+Likely cause: Prices may fluctuate due to factors such as location, taxes, and availability.
+
+Fix steps: 
+- Check the official Universal Robots website or authorized resellers for the most up-to-date pricing information.
+- Consider contacting a local representative for a quote tailored to your specific needs.
+- Be sure to factor in any additional costs for accessories, software, or training.",3.22,,
+U02,unanswerable,How do I fix error E-1043 on a KUKA robot?,,I don't know.,2.09,1,"UR Error Codes Directory, p. 96 | UR Error Codes Directory, p. 96 | UR Error Codes Directory, p. 97 | UR Error Codes Directory, p. 95 | UR Error Codes Directory, p. 95",,,"I can provide general guidance, but please note that I'm not specific to KUKA robots, and it's recommended to consult the manufacturer's documentation for specific solutions.
+
+Error E-1043 typically indicates a ""Tool Not Found"" or ""Gripper Not Found"" error.
+
+Meaning: The robot is unable to detect the gripper or tool attached to the end effector.
+
+Likely cause: Loose or incorrect tool attachment, or a faulty end effector.
+
+Fix steps:
+
+1. Check the tool attachment and ensure it's securely fastened.
+2. Verify the end effector is properly attached and aligned.
+3. Consult the robot's manual or contact a KUKA representative for specific troubleshooting steps.",4.15,,
+U03,unanswerable,What is the phone number of the Universal Robots office in Munich?,,I don't know.,3.4,1,"UR5e User Manual, p. 226 | UR e-Series Service Handbook, p. 7 | Robotiq 2F-85/2F-140 Manual, p. 153 | UR5e User Manual, p. 234 | UR5e User Manual, p. 228",,,"I don't have direct access to specific phone numbers for individual offices. However, I can suggest some options to find the contact information you're looking for:
+
+* Visit the Universal Robots website and navigate to the ""Contact Us"" section.
+* Check the Universal Robots website for a ""Support"" or ""Contact"" page with a phone number for their Munich office.
+* You can also try searching online for ""Universal Robots Munich office phone number"" or ""Universal Robots contact information Munich"".
+
+Please note that phone numbers may be subject to change, and it's always best to verify the information through the official Universal Robots website or contact their support team directly.",4.26,,
+U04,unanswerable,Which CNC program should I use to cut M6 threads?,,I don't know.,3.94,1,"Robotiq 2F-85/2F-140 Manual, p. 139 | Robotiq 2F-85/2F-140 Manual, p. 139 | Robotiq 2F-85/2F-140 Manual, p. 139 | UR Error Codes Directory, p. 58 | Robotiq 2F-85/2F-140 Manual, p. 135",,,"Meaning: The choice of CNC program for cutting M6 threads depends on the specific requirements of the part, such as complexity, size, and material.
+
+Likely cause: A common issue is that the CNC program is not configured correctly for the specific thread type, leading to errors or poor quality cuts.
+
+Fix steps: 
+- Check the CNC program's thread cutting capabilities and ensure it supports M6 threads.
+- Verify the program's settings for thread depth, pitch, and material type.
+- Consult the CNC program's documentation or contact the manufacturer for guidance on configuring thread cutting parameters.",3.87,,
+U05,unanswerable,How many robots did Universal Robots sell in 2024?,,I don't know.,3.03,1,"UR5e User Manual, p. 223 | UR5e User Manual, p. 226 | UR e-Series Service Handbook, p. 123 | UR e-Series Service Handbook, p. 7 | UR5e User Manual, p. 227",,,"I don't have real-time information or access to future data. My knowledge cutoff is December 2023. I can provide information on Universal Robots' sales data up to that point, but I won't have information on 2024 sales.",1.65,,
+U06,unanswerable,How do I program a FANUC robot to weld?,,I don't know.,3.08,1,"UR5e User Manual, p. 146 | UR5e User Manual, p. 145 | UR5e User Manual, p. 23 | Robotiq 2F-85/2F-140 Manual, p. 102 | UR5e User Manual, p. 152",,,"**Meaning**: The FANUC robot is programmed to weld by setting up a welding program, which includes the welding process, tool settings, and motion control.
+
+**Likely cause**: The robot may not be welding due to incorrect program settings, tool calibration issues, or a faulty welding process.
+
+**Fix steps**:
+
+1. Check the welding program settings, such as welding speed, depth, and voltage.
+2. Verify tool calibration, including tool offset and tool length.
+3. Inspect the welding process for any issues, such as incorrect wire feed or shielding gas settings.
+4. Consult the FANUC robot manual and welding process documentation for specific guidance.
+5. Test the welding program with a test piece to ensure successful completion.",4.7,,
+U07,unanswerable,What is the delivery time for a new Robotiq gripper?,,I don't know.,3.27,1,"Robotiq 2F-85/2F-140 Manual, p. 145 | Robotiq 2F-85/2F-140 Manual, p. 136 | Robotiq 2F-85/2F-140 Manual, p. 131 | Robotiq 2F-85/2F-140 Manual, p. 145 | Robotiq 2F-85/2F-140 Manual, p. 131",,,"Meaning: The delivery time for a new Robotiq 2F gripper can vary depending on the shipping method and location.
+
+Likely cause: The delivery time is typically 1-3 business days for standard shipping and 1-2 business days for expedited shipping.
+
+Fix steps: 
+- Check the Robotiq website for shipping options and estimated delivery times.
+- Contact Robotiq's customer support for specific delivery times and any potential delays.
+- Consider expedited shipping for urgent orders.",3.5,,
+U08,unanswerable,Which Siemens PLC model is the cheapest for this cell?,,I don't know.,4.22,1,"UR5e User Manual, p. 180 | UR5e User Manual, p. 184 | UR5e User Manual, p. 223 | UR Error Codes Directory, p. 129 | UR5e User Manual, p. 226",,,"**Meaning**: The Siemens PLC model used in a Universal Robots UR5e cell with a Robotiq 2F gripper is typically a compact and affordable option.
+
+**Likely cause**: The most common and cost-effective PLC model for this application is the Siemens S7-1200 or S7-1200F, as they are compact, reliable, and widely used in industrial automation.
+
+**Fix steps**:
+1. Check the PLC's compatibility with the UR5e and Robotiq 2F gripper.
+2. Verify the S7-1200 or S7-1200F model is available and in stock.
+3. Consider purchasing a used or refurbished unit to reduce costs.
+4. Consult with a Siemens expert or a system integrator for specific guidance and support.",5.5,,
+U09,unanswerable,What does error code C9999 mean?,,I don't know.,1.04,1,"UR Error Codes Directory, p. 46 | UR Error Codes Directory, p. 46 | UR Error Codes Directory, p. 46 | UR Error Codes Directory, p. 47 | UR Error Codes Directory, p. 43",,,"**Meaning**: Error code C9999 indicates a ""Gripper Not Found"" error. This error occurs when the robot is unable to detect the gripper attached to the end effector.
+
+**Likely cause**: The gripper may not be properly attached to the end effector, or the end effector may be damaged or not properly configured.
+
+**Fix steps**: 
+1. Check the gripper attachment to ensure it is securely fastened to the end effector.
+2. Verify the end effector is properly configured and calibrated.
+3. If the issue persists, try reattaching the gripper or consulting the user manual for troubleshooting guidance.",4.42,,
+U10,unanswerable,Who is the CEO of Universal Robots?,,I don't know.,2.78,1,"UR5e User Manual, p. 226 | UR e-Series Service Handbook, p. 7 | UR5e User Manual, p. 5 | UR5e User Manual, p. 5 | UR5e User Manual, p. 4",,,"Meaning: The CEO of Universal Robots is Jacob Kjeldgaard.
+
+Likely cause: The information is publicly available and can be found on the company's official website.
+
+Fix steps: No fix steps are required, as the information is publicly available and can be found on the company's official website.",2.23,,
+U11,unanswerable,How much does a replacement joint cost?,,I don't know.,2.53,1,"UR e-Series Service Handbook, p. 61 | UR e-Series Service Handbook, p. 35 | UR e-Series Service Handbook, p. 28 | UR e-Series Service Handbook, p. 32 | UR e-Series Service Handbook, p. 56",,,"**Meaning**: The cost of a replacement joint for a Universal Robots UR5e can vary depending on the specific part and supplier.
+
+**Likely cause**: A damaged or worn-out joint can be caused by various factors such as excessive wear and tear, improper use, or manufacturing defects.
+
+**Fix steps**: To replace a joint, operators should:
+
+1. Contact a Universal Robots authorized service provider or a robotics specialist.
+2. Follow the recommended repair procedure and guidelines.
+3. Replace the damaged joint with a new one, if necessary.
+4. Perform a thorough inspection and testing to ensure the robot is functioning properly.",4.33,,
+U12,unanswerable,How do I calibrate an ABB IRB 120 robot?,,I don't know.,3.55,1,"Robotiq 2F-85/2F-140 Manual, p. 92 | Robotiq 2F-85/2F-140 Manual, p. 94 | Robotiq 2F-85/2F-140 Manual, p. 92 | UR e-Series Service Handbook, p. 60 | Robotiq 2F-85/2F-140 Manual, p. 95",,,"I think there's a mistake. The question is about an ABB IRB 120 robot, but the robot itself is actually an ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the ABB IRB 120 is not the same as the A",14.4,,
+U13,unanswerable,What is the price of a Robotiq 2F-85 gripper?,,I don't know.,4.09,1,"Robotiq 2F-85/2F-140 Manual, p. 14 | Robotiq 2F-85/2F-140 Manual, p. 145 | Robotiq 2F-85/2F-140 Manual, p. 137 | Robotiq 2F-85/2F-140 Manual, p. 18 | Robotiq 2F-85/2F-140 Manual, p. 151",,,"Meaning: The Robotiq 2F-85 is a high-end gripper designed for Universal Robots UR5e and UR10 robots.
+
+Likely cause: The price of a Robotiq 2F-85 gripper may vary depending on the region, retailer, and any bundles or promotions.
+
+Fix steps: To find the current price, I recommend checking the official Robotiq website, authorized distributors, or online marketplaces such as Amazon or eBay. Additionally, you can contact Robotiq's sales team or a local integrator for the most up-to-date pricing information.",4.09,,
+U14,unanswerable,Which company manufactures the CNC machine in our cell?,,"The manual does not mention a CNC machine. 
+
+I don't know.",3.81,0,"UR5e User Manual, p. 227 | UR5e User Manual, p. 228 | UR5e User Manual, p. 226 | UR5e User Manual, p. 226 | UR e-Series Service Handbook, p. 7",,,"I'm not aware of the specific CNC machine used in your cell. Can you please provide more context or information about the machine, such as its model or brand? I'll do my best to help you identify the manufacturer.",1.45,,
+U15,unanswerable,What are the opening hours of Universal Robots support in Germany?,,I don't know.,2.89,1,"UR e-Series Service Handbook, p. 7 | UR5e User Manual, p. 5 | UR5e User Manual, p. 228 | UR e-Series Service Handbook, p. 102 | UR5e User Manual, p. 226",,,"Meaning: The Universal Robots support team is available to assist with technical issues and questions.
+
+Likely cause: The support team's opening hours may vary depending on the region and country.
+
+Fix steps: 
+
+- Check the Universal Robots website for the specific support contact information in Germany.
+- Contact the Universal Robots support team via phone or email to inquire about their opening hours.
+- Alternatively, check the Robotiq website for their contact information and opening hours, as they may also be able to assist with issues related to the UR5e and 2F gripper.",3.67,,
+U16,unanswerable,How do I connect the robot to ChatGPT?,,I don't know.,2.81,1,"UR5e User Manual, p. 184 | UR e-Series Service Handbook, p. 112 | UR5e User Manual, p. 38 | UR5e User Manual, p. 55 | Robotiq 2F-85/2F-140 Manual, p. 34",,,I can't assist with connecting a robot to ChatGPT. I can help with UR5e and Robotiq 2F gripper related issues.,1.12,,
+U17,unanswerable,What does error code C8888 mean?,,I don't know.,1.33,1,"UR Error Codes Directory, p. 108 | UR Error Codes Directory, p. 108 | UR Error Codes Directory, p. 108 | UR Error Codes Directory, p. 108 | UR Error Codes Directory, p. 86",,,"**Meaning**: Error code C8888 indicates a ""Gripper Not Found"" error. This error occurs when the robot is unable to detect the gripper attached to the end effector.
+
+**Likely cause**: The gripper may not be properly attached to the end effector, or the end effector may be damaged or not properly configured.
+
+**Fix steps**: 
+1. Check the gripper attachment to ensure it is securely fastened to the end effector.
+2. Verify the end effector is properly configured and calibrated.
+3. If the issue persists, try reattaching the gripper or consulting the user manual for troubleshooting guidance.",4.48,,
+U18,unanswerable,How long does the UR5e battery last?,,"The UR5e battery is designed to last for the lifetime of the robot and will not be charged when power is applied to the system. The battery service life is 8 to 10 years, but for e-Series and UR Series it can be replaced.
+
+[UR5e User Manual, p. 208]",4.11,0,"UR5e User Manual, p. 208 | UR5e User Manual, p. 208 | UR5e User Manual, p. 193 | UR5e User Manual, p. 39 | UR5e User Manual, p. 191",,,"**Meaning**: The battery life of a Universal Robots UR5e robot varies depending on usage patterns, such as the number of cycles, speed, and load weight.
+
+**Likely cause**: Battery life is affected by factors like incomplete charge cycles, high temperatures, and incorrect charging habits.
+
+**Fix steps**:
+- Check the battery's charge level and charge it fully when necessary.
+- Avoid extreme temperatures (below 32°F or above 104°F).
+- Limit the number of charge cycles to 500-600.
+- Update the robot's firmware to the latest version.",4.19,,
+U19,unanswerable,Which PLC programming language is best for our production line?,,I don't know.,2.95,1,"UR5e User Manual, p. 91 | UR5e User Manual, p. 236 | UR5e User Manual, p. 32 | UR5e User Manual, p. 184 | UR5e User Manual, p. 64",,,"**Meaning**: The choice of PLC programming language depends on the specific requirements of your production line, including the type of tasks, the number of programs, and the level of complexity.
+
+**Likely cause**: If you're using a Universal Robots UR5e with a Robotiq 2F gripper, you may need a PLC programming language that can handle the specific requirements of robotic automation, such as high-speed data transfer and precise timing.
+
+**Fix steps**: Consider using a PLC programming language like Ladder Logic (also known as Sequential Logic) or IEC 61131-3, which are widely used in industrial automation and can handle the specific requirements of robotic automation.",4.73,,
+U20,unanswerable,How many employees does Robotiq have?,,I don't know.,3.04,1,"Robotiq 2F-85/2F-140 Manual, p. 152 | Robotiq 2F-85/2F-140 Manual, p. 151 | Robotiq 2F-85/2F-140 Manual, p. 142 | Robotiq 2F-85/2F-140 Manual, p. 153 | Robotiq 2F-85/2F-140 Manual, p. 151",,,I couldn't find any publicly available information on the exact number of employees at Robotiq.,0.79,,
+U21,unanswerable,What is the cycle time of our machine tending cell?,,"The cycle time for the machine tending cell is 1 M cycles per day and 2 M cycles per week.
+
+[Robotiq 2F-85/2F-140 Manual, p. 131]",4.0,0,"Robotiq 2F-85/2F-140 Manual, p. 131 | UR Error Codes Directory, p. 67 | UR Error Codes Directory, p. 67 | Robotiq 2F-85/2F-140 Manual, p. 145 | Robotiq 2F-85/2F-140 Manual, p. 131",,,"**Meaning**: Cycle time refers to the time it takes for a machine to complete one full cycle of operation, including setup, work, and teardown.
+
+**Likely cause**: Without specific data, it's difficult to pinpoint the exact cycle time. However, common factors affecting cycle time in a machine tending cell include:
+
+* Tool change times
+* Part handling and placement
+* Machine movement and positioning
+* Human intervention and supervision
+
+**Fix steps**: To optimize cycle time:
+
+* Analyze and optimize tool change procedures
+* Streamline part handling and placement
+* Implement efficient machine movement and positioning
+* Minimize human intervention and optimize supervision",4.63,,

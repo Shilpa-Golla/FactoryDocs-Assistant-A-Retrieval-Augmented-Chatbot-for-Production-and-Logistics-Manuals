@@ -1,0 +1,21 @@
+id,type,question,expected
+PP01,problem,The arm stops and will not go further when it is stretched straight up above its base,UR5e User Manual:47;UR5e User Manual:48;UR5e User Manual:61;UR5e User Manual:146
+PP02,problem,On cold Monday mornings the robot is weak and stops a lot in the first minutes,UR5e User Manual:54
+PP03,problem,The fingertips look worn and parts start slipping out,Robotiq 2F-85/2F-140 Manual:131;Robotiq 2F-85/2F-140 Manual:134;Robotiq 2F-85/2F-140 Manual:135
+PP04,problem,After we put new finger pads on the gripper it does not close all the way anymore,Robotiq 2F-85/2F-140 Manual:52;Robotiq 2F-85/2F-140 Manual:92;Robotiq 2F-85/2F-140 Manual:93;Robotiq 2F-85/2F-140 Manual:94
+PP05,problem,Grease and dirt from the machine are all over the robot arm,UR5e User Manual:210;UR5e User Manual:211;UR5e User Manual:212;UR e-Series Service Handbook:19
+PP06,problem,Nobody remembers the admin password of the robot anymore,UR5e User Manual:113;UR5e User Manual:173
+PP07,problem,We need to move the robot to another hall next week,UR5e User Manual:205;UR5e User Manual:206;UR5e User Manual:207;UR e-Series Service Handbook:125
+PP08,problem,After a joint was swapped the robot goes to slightly wrong positions,UR e-Series Service Handbook:56;UR e-Series Service Handbook:57;UR e-Series Service Handbook:58;UR e-Series Service Handbook:59;UR e-Series Service Handbook:60
+PP09,problem,The cable of the teach pendant is damaged,UR e-Series Service Handbook:20;UR e-Series Service Handbook:82;UR e-Series Service Handbook:83
+PP10,problem,Support wants the log files of the robot but I do not know how to get them,UR e-Series Service Handbook:95;UR e-Series Service Handbook:96;UR e-Series Service Handbook:113
+PP11,problem,The robot wobbles on its table when it moves fast,UR5e User Manual:38;UR5e User Manual:41;UR5e User Manual:42
+PP12,problem,The control box gets very hot inside our cabinet,UR5e User Manual:45
+PP13,problem,Our machine outputs stay switched on after the robot program stops,UR5e User Manual:91
+PP14,problem,We want to switch the robot on from our machine control panel instead of the pendant,UR5e User Manual:92
+PP15,problem,The gripper has done more than two million cycles now,Robotiq 2F-85/2F-140 Manual:131;Robotiq 2F-85/2F-140 Manual:136
+PP16,problem,I get small electric shocks when I touch the gripper fingers,Robotiq 2F-85/2F-140 Manual:21;Robotiq 2F-85/2F-140 Manual:31
+PP17,problem,The whole robot system is frozen and I want to restart everything completely,UR e-Series Service Handbook:118
+PP18,problem,Our tower light should show when the robot arm has power but it never lights up,UR5e User Manual:77
+PP19,problem,In manual mode the robot will not run my program when I tap play,UR5e User Manual:21;UR5e User Manual:22
+PP20,problem,The gripper fingers feel loose and do not spring back properly,Robotiq 2F-85/2F-140 Manual:134

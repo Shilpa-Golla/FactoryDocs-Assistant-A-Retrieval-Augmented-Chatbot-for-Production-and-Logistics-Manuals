@@ -1,0 +1,28 @@
+id,type,question,expected
+E1,error_code,C157A2,UR Error Codes Directory:35
+E2,error_code,What does error C153A0 mean?,UR Error Codes Directory:34
+E3,error_code,The robot shows C162. What should I do?,UR Error Codes Directory:38
+E4,error_code,What does C163A0 on the base joint mean?,UR Error Codes Directory:38
+E5,error_code,What does error C155 mean?,UR Error Codes Directory:35
+E6,error_code,What is error C204A1?,UR Error Codes Directory:55
+E7,error_code,What causes error C50A100?,UR Error Codes Directory:24
+P1,problem,The robot keeps dropping parts,Robotiq 2F-85/2F-140 Manual:63;Robotiq 2F-85/2F-140 Manual:64
+P2,problem,The gripper LED is solid red,Robotiq 2F-85/2F-140 Manual:9;Robotiq 2F-85/2F-140 Manual:55;Robotiq 2F-85/2F-140 Manual:141;Robotiq 2F-85/2F-140 Manual:142
+P3,problem,The robot stops again and again with protective stops,UR e-Series Service Handbook:119;UR e-Series Service Handbook:120;UR Error Codes Directory:38;UR Error Codes Directory:39
+P4,problem,The gripper got too hot and stopped working,Robotiq 2F-85/2F-140 Manual:55
+P5,problem,The robot cannot hold its position after I mounted a new tool,UR Error Codes Directory:35;UR5e User Manual:105;UR5e User Manual:107
+P6,problem,The robot hit something during the program and stopped,UR Error Codes Directory:35;UR Error Codes Directory:36
+R1,procedure,How do I set the payload for a new gripper?,UR5e User Manual:105;UR5e User Manual:107;UR5e User Manual:108
+R2,procedure,How do I move the robot arm by hand?,UR5e User Manual:60;UR5e User Manual:61
+R3,procedure,How do I install the Robotiq URCap on an e-Series robot?,Robotiq 2F-85/2F-140 Manual:41
+R4,procedure,How do I activate the gripper from PolyScope?,Robotiq 2F-85/2F-140 Manual:44
+R5,procedure,When and how do I replace the gripper fingertips?,Robotiq 2F-85/2F-140 Manual:135
+R6,procedure,How can the robot estimate the payload automatically?,UR5e User Manual:108
+M1,multi_doc,What is the maximum payload of the UR5e and how heavy is the 2F-85 gripper?,UR5e User Manual:15;Robotiq 2F-85/2F-140 Manual:123
+M2,multi_doc,After installing the Robotiq gripper which payload and center of gravity settings do I need on the robot?,Robotiq 2F-85/2F-140 Manual:37;UR5e User Manual:107
+M3,multi_doc,What can I do to prevent protective stops?,UR e-Series Service Handbook:120;UR Error Codes Directory:34;UR Error Codes Directory:38
+U1,unanswerable,What is the price of a UR5e robot?,
+U2,unanswerable,How do I fix error E-1043 on a KUKA robot?,
+U3,unanswerable,What is the phone number of the Universal Robots office in Munich?,
+U4,unanswerable,Which CNC program should I use to cut M6 threads?,
+U5,unanswerable,How many robots did Universal Robots sell in 2024?,

@@ -1,0 +1,61 @@
+id,type,question,expected
+FE01,error_code,What does C743A2 mean?,UR Error Codes Directory:169
+FE02,error_code,The robot shows C201A3. What should I do?,UR Error Codes Directory:54;UR Error Codes Directory:55
+FE03,error_code,C283A19,UR Error Codes Directory:87
+FE04,error_code,What causes error C352A0?,UR Error Codes Directory:144
+FE05,error_code,What does C194A129 mean?,UR Error Codes Directory:50
+FE06,error_code,How do I fix C283A173?,UR Error Codes Directory:101
+FE07,error_code,Explain error C200A16,UR Error Codes Directory:53
+FE08,error_code,The teach pendant shows C4A18. What now?,UR Error Codes Directory:14
+FE09,error_code,What does C316A1 mean?,UR Error Codes Directory:125
+FE10,error_code,What is error C338A13?,UR Error Codes Directory:129;UR Error Codes Directory:130
+FE11,error_code,C192A20 appeared. What does it mean?,UR Error Codes Directory:46;UR Error Codes Directory:47
+FE12,error_code,What does C200A4 indicate?,UR Error Codes Directory:51
+FE13,error_code,How do I solve C283A115?,UR Error Codes Directory:95
+FE14,error_code,What does C222A2 mean?,UR Error Codes Directory:59
+FE15,error_code,The robot shows C296A37,UR Error Codes Directory:112
+FP01,problem,The gripper stopped and there seems to be no communication with it,Robotiq 2F-85/2F-140 Manual:55;Robotiq 2F-85/2F-140 Manual:141;Robotiq 2F-85/2F-140 Manual:142
+FP02,problem,The gripper reports that its voltage is too low,Robotiq 2F-85/2F-140 Manual:56;Robotiq 2F-85/2F-140 Manual:130
+FP03,problem,The robot suddenly moves slowly when it gets close to the machine,UR5e User Manual:118;UR5e User Manual:126
+FP04,problem,The robot stops every time someone walks through the light curtain,UR5e User Manual:81
+FP05,problem,The USB stick is not recognized when I try to update the software,UR e-Series Service Handbook:89
+FP06,problem,The robot is about to hit something and I need to move it back without normal power,UR5e User Manual:199;UR5e User Manual:200;UR5e User Manual:201;UR5e User Manual:202
+FP07,problem,The LED on the USB to RS485 converter is quickly blinking red and green,Robotiq 2F-85/2F-140 Manual:142
+FP08,problem,The robot cannot reach the part because it is too far away,UR5e User Manual:15;UR5e User Manual:47
+FP09,problem,The gripper closes too slowly,Robotiq 2F-85/2F-140 Manual:108;Robotiq 2F-85/2F-140 Manual:123
+FP10,problem,The gripper got wet with coolant from the CNC machine,Robotiq 2F-85/2F-140 Manual:21
+FP11,problem,Our hall is at -5 degrees Celsius in winter. Can the gripper still work?,Robotiq 2F-85/2F-140 Manual:21
+FP12,problem,The teach pendant screen stays black when I power on the control box,UR5e User Manual:66
+FP13,problem,The robot is too slow while I test my program in manual mode,UR5e User Manual:27;UR5e User Manual:197
+FP14,problem,The gripper is too weak to hold heavy metal parts,Robotiq 2F-85/2F-140 Manual:123;Robotiq 2F-85/2F-140 Manual:125
+FP15,problem,Our robot was stored for 8 months. What should we consider before using it?,UR5e User Manual:208
+FR01,procedure,How do I configure a safety plane?,UR5e User Manual:134
+FR02,procedure,How do I add a MoveJ to my program?,UR5e User Manual:159
+FR03,procedure,How do I format a USB stick for a software update?,UR e-Series Service Handbook:89
+FR04,procedure,How do I shut down the robot correctly?,UR5e User Manual:39;UR5e User Manual:63
+FR05,procedure,How do I mount the gripper onto an e-Series robot wrist?,Robotiq 2F-85/2F-140 Manual:23;Robotiq 2F-85/2F-140 Manual:25
+FR06,procedure,How do I calibrate the gripper stroke after changing fingertips?,Robotiq 2F-85/2F-140 Manual:92;Robotiq 2F-85/2F-140 Manual:94
+FR07,procedure,When does the gripper need an overhaul?,Robotiq 2F-85/2F-140 Manual:136
+FR08,procedure,Which inspections are recommended for the robot arm and how often?,UR5e User Manual:213
+FR09,procedure,Where do I find the part numbers for robot spare parts?,UR e-Series Service Handbook:122
+FR10,procedure,How do I add a waypoint to a program?,UR5e User Manual:146
+FM01,multi_doc,How heavy are the UR5e robot arm and the 2F-85 gripper together?,UR5e User Manual:15;Robotiq 2F-85/2F-140 Manual:123
+FM02,multi_doc,What is the reach of the UR5e and the stroke of the 2F-85 gripper?,UR5e User Manual:15;Robotiq 2F-85/2F-140 Manual:123
+FM03,multi_doc,Can both the robot and the gripper work in a hall at 45 degrees Celsius?,UR5e User Manual:15;Robotiq 2F-85/2F-140 Manual:21
+FM04,multi_doc,Which supply voltage does the gripper need and can the UR tool connector provide it?,Robotiq 2F-85/2F-140 Manual:130;UR5e User Manual:100
+FM05,multi_doc,What grasp force does the 2F-85 have and what is the maximum payload of the UR5e?,Robotiq 2F-85/2F-140 Manual:123;UR5e User Manual:15
+FM06,multi_doc,How often should the robot arm be inspected and how often the gripper?,UR5e User Manual:213;Robotiq 2F-85/2F-140 Manual:134
+FM07,multi_doc,What IP rating do the control box and the gripper have?,UR5e User Manual:45;Robotiq 2F-85/2F-140 Manual:21
+FM08,multi_doc,Which software do I need to control the gripper from PolyScope and how do I update PolyScope?,Robotiq 2F-85/2F-140 Manual:41;UR e-Series Service Handbook:91
+FM09,multi_doc,How much power does the UR5e use and how much current does the gripper power supply deliver?,UR5e User Manual:15;Robotiq 2F-85/2F-140 Manual:20
+FM10,multi_doc,What should I check before using Freedrive and how heavy is the 2F-85 gripper for the payload setting?,UR5e User Manual:168;Robotiq 2F-85/2F-140 Manual:123
+FU01,unanswerable,How do I calibrate an ABB IRB 120 robot?,
+FU02,unanswerable,What is the price of a Robotiq 2F-85 gripper?,
+FU03,unanswerable,Which company manufactures the CNC machine in our cell?,
+FU04,unanswerable,What are the opening hours of Universal Robots support in Germany?,
+FU05,unanswerable,How do I connect the robot to ChatGPT?,
+FU06,unanswerable,What does error code C8888 mean?,
+FU07,unanswerable,How long does the UR5e battery last?,
+FU08,unanswerable,Which PLC programming language is best for our production line?,
+FU09,unanswerable,How many employees does Robotiq have?,
+FU10,unanswerable,What is the cycle time of our machine tending cell?,

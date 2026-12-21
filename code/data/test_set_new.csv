@@ -1,0 +1,51 @@
+id,type,question,expected
+NE01,error_code,What does C158A3 mean?,UR Error Codes Directory:36;UR Error Codes Directory:37
+NE02,error_code,The robot stopped with C283A50,UR Error Codes Directory:90
+NE03,error_code,What should I do about error C306A1?,UR Error Codes Directory:119
+NE04,error_code,C261A5,UR Error Codes Directory:62
+NE05,error_code,What does C191A30 mean and how do I fix it?,UR Error Codes Directory:44
+NE06,error_code,What is the cause of C71A8?,UR Error Codes Directory:29
+NE07,error_code,The robot shows C283A11. What does it mean?,UR Error Codes Directory:86
+NE08,error_code,C103A1 appeared on the teach pendant. What now?,UR Error Codes Directory:33
+NE09,error_code,What does C296A44 mean?,UR Error Codes Directory:112;UR Error Codes Directory:113
+NE10,error_code,How do I fix C305A4?,UR Error Codes Directory:118
+NE11,error_code,What does error C306A9 indicate?,UR Error Codes Directory:119
+NE12,error_code,The robot shows C283A52,UR Error Codes Directory:90
+NE13,error_code,What does C340A3 mean?,UR Error Codes Directory:131;UR Error Codes Directory:132
+NE14,error_code,Explain error C192A10,UR Error Codes Directory:46
+NE15,error_code,What is error C57?,UR Error Codes Directory:27
+NP01,problem,The gripper LED is blinking red and blue,Robotiq 2F-85/2F-140 Manual:9;Robotiq 2F-85/2F-140 Manual:56
+NP02,problem,The gripper loses the part while the robot is moving,Robotiq 2F-85/2F-140 Manual:63;Robotiq 2F-85/2F-140 Manual:64
+NP03,problem,The robot does not let me change the safety settings,UR5e User Manual:112;UR5e User Manual:113;UR5e User Manual:121;UR5e User Manual:122
+NP04,problem,My sensor on the tool connector does not get the right voltage,UR5e User Manual:98;UR5e User Manual:100
+NP05,problem,Freedrive moves strangely after we mounted the robot on a wall,UR5e User Manual:58;UR5e User Manual:59;UR5e User Manual:168
+NP06,problem,The emergency stop button was pressed and now the robot will not start,UR5e User Manual:85;UR5e User Manual:195
+NP07,problem,The gripper is not detected in PolyScope,Robotiq 2F-85/2F-140 Manual:43;Robotiq 2F-85/2F-140 Manual:86;Robotiq 2F-85/2F-140 Manual:87;Robotiq 2F-85/2F-140 Manual:143
+NP08,problem,The gripper squeezes soft parts too hard,Robotiq 2F-85/2F-140 Manual:58;Robotiq 2F-85/2F-140 Manual:108
+NP09,problem,The robot stops when it moves too fast near a safety plane,UR Error Codes Directory:89
+NP10,problem,After an emergency stop the gripper still holds the part,Robotiq 2F-85/2F-140 Manual:51
+NP11,problem,A joint moved too far during the brake release,UR Error Codes Directory:84
+NP12,problem,I cannot tell if the gripper really picked up the part,Robotiq 2F-85/2F-140 Manual:108;Robotiq 2F-85/2F-140 Manual:109
+NR01,procedure,How and how often should I clean the Robotiq gripper?,Robotiq 2F-85/2F-140 Manual:133
+NR02,procedure,How often should I inspect the gripper and what do I check?,Robotiq 2F-85/2F-140 Manual:134
+NR03,procedure,How do I set a safety password?,UR5e User Manual:112;UR5e User Manual:122
+NR04,procedure,How do I set the stopping time and stopping distance limits?,UR5e User Manual:115;UR5e User Manual:116;UR5e User Manual:190
+NR05,procedure,How do I update the robot software?,UR e-Series Service Handbook:88;UR e-Series Service Handbook:91
+NR06,procedure,How do I make a backup of the robot programs?,UR e-Series Service Handbook:95;UR e-Series Service Handbook:96;UR e-Series Service Handbook:97;UR e-Series Service Handbook:99
+NR07,procedure,How do I use the Log Viewer?,UR e-Series Service Handbook:100;UR e-Series Service Handbook:101
+NR08,procedure,How do I uninstall the gripper URCap?,Robotiq 2F-85/2F-140 Manual:45
+NR09,procedure,How do I configure a Safe Home position?,UR5e User Manual:131;UR5e User Manual:132
+NR10,procedure,How do I visually inspect the robot arm?,UR e-Series Service Handbook:18
+NR11,procedure,What should I check on the control box during a visual inspection?,UR e-Series Service Handbook:24
+NR12,procedure,How do I connect a device to the tool connector?,UR5e User Manual:98
+NM01,multi_doc,Can a UR5e with a 2F-140 gripper lift a 3 kg part with a friction grasp?,UR5e User Manual:15;Robotiq 2F-85/2F-140 Manual:125
+NM02,multi_doc,What IP rating do the UR5e robot arm and the Robotiq gripper have?,UR5e User Manual:15;Robotiq 2F-85/2F-140 Manual:21
+NM03,multi_doc,What is the allowed ambient temperature of the robot and which error appears when it is too cold?,UR5e User Manual:15;UR Error Codes Directory:62
+NM04,multi_doc,Which payload do I enter after mounting the 2F-85 gripper and how can the robot estimate it?,Robotiq 2F-85/2F-140 Manual:123;UR5e User Manual:105;UR5e User Manual:108
+NM05,multi_doc,After an emergency stop how do I reset the robot and release the gripper?,UR5e User Manual:195;Robotiq 2F-85/2F-140 Manual:51
+NU01,unanswerable,How do I program a FANUC robot to weld?,
+NU02,unanswerable,What is the delivery time for a new Robotiq gripper?,
+NU03,unanswerable,Which Siemens PLC model is the cheapest for this cell?,
+NU04,unanswerable,What does error code C9999 mean?,
+NU05,unanswerable,Who is the CEO of Universal Robots?,
+NU06,unanswerable,How much does a replacement joint cost?,

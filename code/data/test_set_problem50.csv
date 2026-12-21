@@ -1,0 +1,51 @@
+id,type,question,expected
+QP01,problem,The robot asks me for some number the first time we turn it on,UR5e User Manual:54;UR5e User Manual:55
+QP02,problem,After switching on a box pops up asking me to check the safety settings,UR5e User Manual:56;UR5e User Manual:124
+QP03,problem,The arm will not get ready to work and the button at the bottom of the screen stays red,UR5e User Manual:27;UR5e User Manual:56;UR5e User Manual:57
+QP04,problem,The robot keeps asking how it is mounted every time we start it,UR5e User Manual:58
+QP05,problem,I want to switch the robot off properly at the end of the shift,UR5e User Manual:39;UR5e User Manual:63
+QP06,problem,Our PLC needs to send signals to the robot over the network,UR5e User Manual:67;UR5e User Manual:174;UR5e User Manual:175
+QP07,problem,Our factory uses Profinet and the robot has to talk to it,UR5e User Manual:67;UR5e User Manual:174;UR5e User Manual:179
+QP08,problem,A colleague wants to check the robot remotely from the office,UR5e User Manual:67;UR5e User Manual:184;UR5e User Manual:185
+QP09,problem,My hand almost got squeezed between the parts of the robot arm,UR5e User Manual:30;UR5e User Manual:189
+QP10,problem,We need to know how far the robot keeps moving after it is stopped to place our fence,UR5e User Manual:115;UR5e User Manual:128;UR5e User Manual:190;UR5e User Manual:191
+QP11,problem,The robot went past a limit and now it only lets me move it back slowly,UR5e User Manual:119;UR5e User Manual:126;UR5e User Manual:199
+QP12,problem,After each job the robot should go back to a safe parking spot,UR5e User Manual:131;UR5e User Manual:132
+QP13,problem,The tool must never point towards the operator side,UR5e User Manual:139;UR5e User Manual:140
+QP14,problem,The robot should never reach outside the edge of the table,UR5e User Manual:115;UR5e User Manual:133;UR5e User Manual:134
+QP15,problem,I need to save a copy of my robot programs,UR5e User Manual:218;UR5e User Manual:219;UR e-Series Service Handbook:96;UR e-Series Service Handbook:97
+QP16,problem,Our pressure sensor sends a 4 to 20 mA signal and the robot does not read it right,UR5e User Manual:75;UR5e User Manual:93;UR5e User Manual:94
+QP17,problem,The sensor on the tool is wired but the robot never sees its signal,UR5e User Manual:101;UR5e User Manual:102
+QP18,problem,The air valve on the tool does not switch when the program turns the output on,UR5e User Manual:74;UR5e User Manual:103
+QP19,problem,I do not know where to plug the network cable into the control box,UR5e User Manual:66;UR5e User Manual:67
+QP20,problem,We want a big extra screen next to the robot,UR5e User Manual:66
+QP21,problem,We want a key switch to change between automatic and manual operation,UR5e User Manual:84;UR5e User Manual:89
+QP22,problem,Somebody keeps switching the robot to manual mode without permission,UR5e User Manual:114
+QP23,problem,The arm feels heavy and hard to push when I move it by hand,UR5e User Manual:60;UR5e User Manual:62
+QP24,problem,The teach pendant screen is dirty and greasy,UR e-Series Service Handbook:25;UR5e User Manual:211
+QP25,problem,After a power cut the robot should start its program by itself,UR5e User Manual:91;UR5e User Manual:101
+QP26,problem,I want to see the list of warnings the robot showed yesterday,UR5e User Manual:215;UR5e User Manual:216;UR e-Series Service Handbook:104
+QP27,problem,Support asks for the software version and serial number of our robot,UR5e User Manual:220;UR5e User Manual:221
+QP28,problem,Our safety officer wants to check that the robot still stops in time,UR5e User Manual:210;UR e-Series Service Handbook:21
+QP29,problem,IT is worried about connecting the robot to the company network,UR5e User Manual:171;UR5e User Manual:172;UR5e User Manual:173
+QP30,problem,We put a joint back on and I do not know how tight the screws must be,UR e-Series Service Handbook:33;UR e-Series Service Handbook:41
+QP31,problem,The cable between the robot arm and the control box is damaged,UR e-Series Service Handbook:61;UR e-Series Service Handbook:62
+QP32,problem,The air openings on the control box are full of dust,UR e-Series Service Handbook:20;UR e-Series Service Handbook:25
+QP33,problem,We need to plug the control box into the wall power in a new hall,UR5e User Manual:51;UR5e User Manual:52;UR5e User Manual:53
+QP34,problem,We want to hang the control box on the wall to save floor space,UR5e User Manual:44
+QP35,problem,The robot is new and we want to test it properly before the first real job,UR e-Series Service Handbook:26;UR5e User Manual:54
+QP36,problem,The light on the safety board inside the control box is off,UR e-Series Service Handbook:116;UR e-Series Service Handbook:117
+QP37,problem,After a joint was replaced the arm moves the wrong way when I jog it,UR e-Series Service Handbook:54;UR e-Series Service Handbook:55
+QP38,problem,We need to open the control box to change a part inside,UR e-Series Service Handbook:63;UR e-Series Service Handbook:64
+QP39,problem,I need to know which wire of the gripper cable does what,Robotiq 2F-85/2F-140 Manual:32;Robotiq 2F-85/2F-140 Manual:33
+QP40,problem,We do not use the gripper anymore and want to remove its software from the robot,Robotiq 2F-85/2F-140 Manual:45;Robotiq 2F-85/2F-140 Manual:46
+QP41,problem,I want to try the gripper on my laptop before putting it on the robot,Robotiq 2F-85/2F-140 Manual:36;Robotiq 2F-85/2F-140 Manual:142
+QP42,problem,We want to put two grippers on one robot,Robotiq 2F-85/2F-140 Manual:27;Robotiq 2F-85/2F-140 Manual:33;Robotiq 2F-85/2F-140 Manual:35;Robotiq 2F-85/2F-140 Manual:98
+QP43,problem,The robot program needs the weight and balance point of the gripper,Robotiq 2F-85/2F-140 Manual:127;Robotiq 2F-85/2F-140 Manual:128
+QP44,problem,The gripper does not fit the flange of our robot,Robotiq 2F-85/2F-140 Manual:18;Robotiq 2F-85/2F-140 Manual:119;Robotiq 2F-85/2F-140 Manual:139
+QP45,problem,We want longer fingers on the gripper for big parts,Robotiq 2F-85/2F-140 Manual:28
+QP46,problem,Dust and chips get into the finger mechanism of the gripper,Robotiq 2F-85/2F-140 Manual:30
+QP47,problem,The gripper icon on the pendant changed colour and the gripper moves slower than I set,Robotiq 2F-85/2F-140 Manual:90;Robotiq 2F-85/2F-140 Manual:91
+QP48,problem,I want to open and close the gripper from the pendant to test it,Robotiq 2F-85/2F-140 Manual:96;Robotiq 2F-85/2F-140 Manual:99
+QP49,problem,Long parts that stick out to the side put a big load on the gripper fingers,Robotiq 2F-85/2F-140 Manual:129
+QP50,problem,The gripper sometimes holds parts with the fingertips and sometimes wraps around them,Robotiq 2F-85/2F-140 Manual:11;Robotiq 2F-85/2F-140 Manual:13;Robotiq 2F-85/2F-140 Manual:126
