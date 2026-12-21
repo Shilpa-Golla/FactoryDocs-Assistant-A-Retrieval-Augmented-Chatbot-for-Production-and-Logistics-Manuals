@@ -8,6 +8,8 @@
 ![Status](https://img.shields.io/badge/status-results%20%26%20evaluation%20(P5)-green)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 
+**Demo video:** [Watch the FactoryDocs Assistant demo](https://drive.google.com/file/d/1p5im-Q3x6n9nsiKPxZeE8YMuqMirzfTq/view?usp=sharing)
+
 ---
 
 ## About the project
