@@ -5,7 +5,7 @@
 > Case Study: Intelligent Systems in Production (MDM-2) · Deggendorf Institute of Technology (THD)
 > Track: Software & Simulation · Lecturer: Hamidreza Heidari, PhD
 
-![Status](https://img.shields.io/badge/status-methodology%20%26%20design%20phase-orange)
+![Status](https://img.shields.io/badge/status-results%20%26%20evaluation%20(P5)-green)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 
 ---
@@ -16,12 +16,11 @@ Collaborative robots like the Universal Robots UR5e are widely used in productio
 
 The cause and the fix are spread across several long manuals: the error code directory, the robot user manual, the gripper manual and the service handbook. Workers often describe the problem in their own words, which simple keyword search (Ctrl+F) cannot handle. General AI chatbots can give confident but wrong answers, which can damage machines or hurt people.
 
-
 **FactoryDocs Assistant** lets the worker type the error code or the problem and answers **only** from these manuals, using Retrieval-Augmented Generation (RAG):
 
 - Finds the relevant part of the manual
 - A local language model writes a short answer
-- **Every answer shows the source page**
+- **Every answer shows the source pages**
 - If the answer is not in the manuals, it says **"I don't know"** instead of guessing
 - Runs **locally** with Ollama, so documents never leave the computer
 
@@ -41,55 +40,65 @@ The cause and the fix are spread across several long manuals: the error code dir
 
 ```mermaid
 flowchart LR
-    A[PDF manuals] --> B[Extract text & tables]
-    B --> C[Split into page-tagged chunks]
-    C --> D[Index: FAISS embeddings + BM25 keywords]
-    Q[Worker question] --> E[Retrieve top-k chunks]
-    D --> E
-    E --> F[Local LLM via Ollama]
-    F --> G{Answer found in chunks?}
-    G -- Yes --> H[Answer + source page]
-    G -- No --> I["I don't know"]
+    A[4 PDF manuals] --> B[Extract text, page kept]
+    B --> C[Chunks: 1 per error code + 800-character text chunks]
+    C --> D[doc2query: 3 worker-style questions per chunk]
+    D --> E[Index: BM25 keywords + FAISS embeddings]
+    Q[Worker question] --> F[Combo retriever: top 5 chunks]
+    E --> F
+    F --> G[Llama 3.2 3B via Ollama]
+    G --> H{Answer in chunks?}
+    H -- Yes --> I[Answer + source pages + number check]
+    H -- No --> J["I don't know"]
 ```
 
-## What we compare
+**Combo retriever (final method):** BM25 and dense search are merged with Reciprocal Rank Fusion (RRF, k = 60).
+Problem descriptions use this hybrid search directly; error codes, procedures and multi-part questions also go through a cross-encoder reranker, an error-code-first rule and question splitting.
 
-All four approaches are tested on the same question set:
+## What we compared
 
-| # | Approach | Description |
-|---|----------|-------------|
-| 1 | Plain LLM | No retrieval, answers from the model's memory (shows hallucination risk) |
-| 2 | BM25 RAG | Keyword search baseline |
-| 3 | Dense RAG | Meaning-based search with sentence embeddings |
-| 4 | Hybrid RAG | BM25 + dense search combined (handles exact error codes like C157A2 and problem descriptions) |
+All methods were tested on the same questions:
 
-We also test different chunk sizes (400 / 800 / 1,000 characters) and top-k values (3 / 5 / 10). Hybrid search fuses the BM25 and dense rankings with Reciprocal Rank Fusion (RRF, k = 60).
+| Approach | Result (hit rate@5, final test set) |
+|----------|------------------|
+| Plain LLM (no manuals) | answer accuracy 2% (baseline) |
+| BM25 only | 86% (baseline) |
+| Dense only (mpnet + FAISS) | 65% (baseline) |
+| Hybrid (BM25 + dense, RRF) | 85% |
+| Hybrid + reranker | 91% |
+| Query rewriting, HyDE | 90–91%, no gain over combo → dropped |
+| **Combo (final)** | **91%, best ranking (MRR 0.81)** |
 
-## Current status: BM25 feasibility check
+Also tested and dropped: section-based chunking (500 / 1,000 characters), images and diagrams (vision model), larger LLMs (out of memory on 8 GB).
 
-A first test on the real manuals (`src/feasibility_bm25.py`): PyMuPDF extraction, 800-character chunks with 100 overlap, BM25 keyword search, 5 example questions. This is a feasibility check, not the evaluation.
+## Results (P5, 22 Dec 2026)
 
-- 690 pages → 1,550 chunks, extracted in 1.8 s on a team laptop; each BM25 query takes under 10 ms
-- The correct page was in the top 5 for **4 of 5** questions, e.g. "C157A2" → Error Codes Directory p. 35 (rank 1), "How do I set the payload for a new gripper" → UR5e User Manual p. 105 "Set Payload" (rank 1)
-- **Missed:** "The robot keeps dropping parts" did not reach the gripper manual, because keyword search needs the manual's own words. This confirms the need for dense and hybrid retrieval.
-- Table-of-contents pages appear in results (they list every code), so front matter will be filtered before indexing.
+**Test set:** 100 questions (25 each: error code, problem description, procedure, multi-part) + 21 unanswerable questions.
+Search is scored automatically; answers were graded by hand (1 = correct, 0.5 = partly correct, 0 = wrong).
 
-## Evaluation
+| KPI | Target | Result |
+|-----|--------|--------|
+| Retrieval hit rate@5 | ≥ 80% | **91%** ✅ |
+| Answer accuracy | ≥ 75%, beats baselines | **76%** (plain LLM: 2%) ✅ |
+| Refusal rate on unanswerable questions | ≥ 80% | **86%** (18 / 21), 0 false refusals ✅ |
+| Median response time (MacBook Air M2, 8 GB) | ≤ 10 s | **4.8 s** ✅ |
 
-**Test set:** 60 team-written questions in 5 types: error code, problem description, multi-document, procedure, and unanswerable.
+**Per question type:**
 
-| KPI | What it measures | Target |
-|-----|------------------|--------|
-| Retrieval hit rate@5 | Correct page is among the top 5 retrieved chunks | ≥ 80% |
-| Answer accuracy | Answer judged correct (3-level rubric, 2 reviewers) | ≥ 75%, beats baselines |
-| Refusal rate | Says "I don't know" on unanswerable questions | ≥ 80% |
-| Response time | Median seconds per answer on a laptop | ≤ 10 s |
+| Type | Search hit@5 | Answer accuracy |
+|------|-------------|-----------------|
+| Error code | 100% | 96% |
+| Problem description | 64% | 52% |
+| Procedure | 100% | 80% |
+| Multi-part | 100% | 76% |
 
-Targets are goals; final results will be added here after the experiments.
+**Main finding:** when the right page is retrieved, 82% of answers are correct; when it is missed, only 11%. All search misses are problem descriptions, so finding the right page for worker language is the main remaining challenge.
+
+Full results: `code/results/`.
 
 ## Data
 
-We use four public manuals for the UR5e robot and its gripper. **The PDFs are not stored in this repository** (copyright); download them from the original sources and place them in `data/raw/`.
+We use four public manuals for the UR5e robot and its gripper. **The PDFs are not stored in this repository** (copyright); download them from the original sources and place them in `code/data/raw/`.
 
 | Document | What it gives | Source |
 |---|---|---|
@@ -103,88 +112,75 @@ We use four public manuals for the UR5e robot and its gripper. **The PDFs are no
 | Purpose | Tool |
 |---------|------|
 | PDF extraction | PyMuPDF (compared with pdfplumber) |
-| Embeddings | sentence-transformers (all-MiniLM-L6-v2) |
-| Vector search | FAISS |
 | Keyword search | rank-bm25 |
-| Hybrid fusion | Reciprocal Rank Fusion (k = 60) |
-| Language model | Ollama with Llama 3.1 8B, runs locally |
-| Evaluation | pandas, RAGAS |
+| Embeddings | sentence-transformers (all-mpnet-base-v2) |
+| Vector search | FAISS |
+| Fusion | Reciprocal Rank Fusion (k = 60) |
+| Reranker | cross-encoder ms-marco-MiniLM-L-6-v2 |
+| Language model | Ollama with Llama 3.2 3B, runs locally |
+| Evaluation | own script (hit rate@5, MRR, refusals, time) + manual grading |
 | Demo app | Streamlit |
 
-## Repository structure (planned)
+## Repository structure
 
 ```
-├── data/
-│   ├── raw/              # downloaded PDFs (not committed)
-│   ├── processed/        # extracted, chunked text
-│   └── test_set.csv      # 60 evaluation questions with answers
-├── src/
-│   ├── feasibility_bm25.py  # first BM25 test on the manuals (done)
-│   ├── extract.py        # PDF text and table extraction
-│   ├── chunk.py          # page-tagged chunking
-│   ├── index.py          # FAISS and BM25 indexes
-│   ├── retrieve.py       # BM25, dense and hybrid retrieval
-│   ├── generate.py       # LLM answering with citations / refusal
-│   └── evaluate.py       # KPI calculation
-├── app/
-│   └── app.py            # Streamlit chat demo
-├── results/              # metrics, tables, error analysis
-├── docs/                 # proposal, slides, report
-├── requirements.txt
+├── code/
+│   ├── src/          # extract.py, retrieve.py, generate.py, evaluate.py, expand.py, config.py
+│   ├── app/          # app.py (Streamlit chat demo)
+│   ├── data/         # test sets (CSV), LABEL_FIXES.md; manuals go in data/raw/ (not committed)
+│   ├── results/      # final evaluation results (22 Dec 2026)
+│   ├── requirements.txt
+│   └── README.md     # how to run the code
+├── feasibility_bm25.py      # first BM25 feasibility check (P3)
+├── FactoryDocs_*.pptx / .pdf  # milestone presentations and proposal
+├── Input Documents/
+├── References_Documents/
 └── README.md
 ```
 
 ## Getting started
 
-### Run the feasibility check (works now)
-
 ```bash
-# 1. Clone the repository
 git clone https://github.com/Shilpa-Golla/FactoryDocs-Assistant-A-Retrieval-Augmented-Chatbot-for-Production-and-Logistics-Manuals.git
-cd FactoryDocs-Assistant-A-Retrieval-Augmented-Chatbot-for-Production-and-Logistics-Manuals
+cd FactoryDocs-Assistant-A-Retrieval-Augmented-Chatbot-for-Production-and-Logistics-Manuals/code
 
-# 2. Install Python packages
+python -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 
-# 3. Download the 4 manuals (links under "Data") into data/raw/, then run
-python src/feasibility_bm25.py data/raw
+# Install Ollama (https://ollama.com) and download the model
+ollama pull llama3.2:3b
+
+# Put the 4 manuals into data/raw/, then:
+python src/extract.py              # read the PDFs and build the chunks
+python src/retrieve.py --build     # build the search index
+streamlit run app/app.py           # start the chat app
 ```
 
-The script expects these file names in the folder: `ErrorCodes.pdf`, `710-965-00_UR5e_User_Manual_en_Global.pdf`, `2F-85_2F-140_UR_PDF_20200211.pdf`, `e-Series_Service_Manual_en.pdf`. It prints the top 5 pages per question and saves `feasibility_results.json`.
-
-### Full system (planned)
-
-These commands will work once the remaining code is added.
+Run the evaluation:
 
 ```bash
-# Install Ollama (https://ollama.com) and download the model
-ollama pull llama3.1:8b
-
-# Build the indexes, then start the chat app
-python src/index.py
-streamlit run app/app.py
+python src/evaluate.py --test data/test_set_dec22.csv --method combo --llm
 ```
 
 ## Milestones
 
 | Phase | Date | Deliverable | Status |
 |-------|------|-------------|--------|
-| P1 | 20 Oct 2026 | Proposal, tech stack, MVP definition | ✅ (revised after lecturer feedback) |
+| P1 | 20 Oct 2026 | Proposal, tech stack, MVP definition | ✅ |
 | P2 | 03 Nov 2026 | Bibliography report, input documents selected, test plan | ✅ |
-| P3 | 24 Nov 2026 | Theoretical framework, methodology, system design; BM25 feasibility check | 🔄 |
-| P4 | 08 Dec 2026 | Dense + hybrid retrieval, LLM answers with citations, full test set, first comparison | ⏳ |
-| P5 | 22 Dec 2026 | Experiments, error analysis, Streamlit demo, demo video, run instructions | ⏳ |
+| P3 | 24 Nov 2026 | Theoretical framework, methodology, system design; BM25 feasibility check | ✅ |
+| P4 | 08 Dec 2026 | Detailed modelling, algorithms, implementation, experimental design | ✅ |
+| P5 | 22 Dec 2026 | Results, evaluation & discussion, live demo | ✅ |
 | Final | 12 Jan 2027 | IEEE report and final presentation | ⏳ |
 
 ## Team
 
 | Name | Role |
 |------|------|
-| Divi Teja Dimmiti | Team Lead · RAG pipeline and LLM integration |
-| Shilpa Golla | PDF extraction and LLM integration |
-| Vijay Boyapati | Evaluation and Streamlit demo |
-
-The test set (60 questions) is written and checked by all three members.
+| Divi Teja Dimmiti | Team Lead · system design, search methods, LLM & evaluation |
+| Shilpa Golla | PDF extraction, chunking & literature review |
+| Vijay Boyapati | Test sets, evaluation runs & Streamlit demo |
 
 ## Safety notice
 
@@ -194,9 +190,11 @@ FactoryDocs Assistant is a **decision aid** for a university project. It is not 
 
 1. P. Lewis et al., "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks," *NeurIPS*, 2020.
 2. Y. Gao et al., "Retrieval-Augmented Generation for Large Language Models: A Survey," arXiv:2312.10997, 2023.
-3. S. Es et al., "RAGAS: Automated Evaluation of Retrieval Augmented Generation," *EACL (Demos)*, 2024.
+3. G. V. Cormack, C. L. A. Clarke and S. Buettcher, "Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods," *ACM SIGIR*, 2009.
 4. N. Reimers and I. Gurevych, "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks," *EMNLP*, 2019.
 5. J. Johnson, M. Douze and H. Jégou, "Billion-scale similarity search with GPUs," *IEEE Trans. Big Data*, vol. 7, no. 3, pp. 535–547, 2021.
 6. S. Robertson and H. Zaragoza, "The Probabilistic Relevance Framework: BM25 and Beyond," *Found. Trends Inf. Retr.*, 2009.
 7. Siemens AG, "The True Cost of Downtime 2024," Siemens Digital Industries, 2024. [Online]. Available: https://assets.new.siemens.com/siemens/assets/api/uuid:1b43afb5-2d07-47f7-9eb7-893fe7d0bc59/TCOD-2024_original.pdf
 8. Universal Robots, "Understanding Protective Stops," support article, 2026. [Online]. Available: https://www.universal-robots.com/articles/ur/robot-care-maintenance/understanding-protective-stops/
+9. R. Nogueira, W. Yang, J. Lin and K. Cho, "Document Expansion by Query Prediction," arXiv:1904.08375, 2019.
+10. N. Thakur et al., "BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models," *NeurIPS Datasets and Benchmarks*, 2021.
